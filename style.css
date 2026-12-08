@@ -173,7 +173,8 @@ label { font-weight: 600; }
 .mark { font-weight: 700; margin-right: 6px; }
 .mark.ok { color: var(--ok); }
 .mark.bad { color: var(--bad); }
-.tag { display: inline-block; font-size: 0.78rem; padding: 1px 8px; border-radius: 99px; background: var(--accent-soft); margin-left: 4px; vertical-align: middle; }
+.tag { display: block; font-size: 0.82rem; font-weight: 400; color: var(--muted); margin-top: 4px; }
+.type-hint { display: block; font-size: 0.85rem; color: var(--muted); margin-bottom: 6px; }
 .explain { margin-top: 12px; padding: 12px; border-radius: 10px; background: var(--bg); font-size: 0.95rem; }
 .explain b { display: block; margin-bottom: 4px; }
 

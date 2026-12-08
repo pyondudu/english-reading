@@ -4,6 +4,15 @@
   var CFG = window.APP_CONFIG || {};
   var TARGET = CFG.TARGET_SECONDS || 480;
   var LETTERS = ["A", "B", "C", "D"];
+  var TYPE_HINT = {
+    "主旨": "問整篇文章主要在講什麼",
+    "細節": "答案在文章裡直接寫出來，找到那一句就能答",
+    "推論": "文章沒有直接寫，要從線索推想",
+    "字義": "猜某個字或片語在文章裡的意思",
+    "指涉": "問 it、they、this 這類字指的是什麼",
+    "計算": "要用文章裡的數字算出答案",
+    "圖表": "要看懂表格、時刻表或條列的資訊"
+  };
   var KEY = { name: "er_nickname", history: "er_history", queue: "er_queue", today: "er_today" };
 
   var passages = [];
@@ -281,7 +290,7 @@
       qt.appendChild(el("span", "mark " + (ok ? "ok" : "bad"), ok ? "○" : "✕"));
       qt.appendChild(el("span", "qnum", (qi + 1) + "."));
       qt.appendChild(document.createTextNode(q.q));
-      qt.appendChild(el("span", "tag", q.type));
+      qt.appendChild(el("span", "tag", "題型：" + q.type));
       li.appendChild(qt);
       var opts = el("div", "opts");
       q.options.forEach(function (o, oi) {
@@ -299,6 +308,7 @@
       li.appendChild(opts);
       var ex = el("div", "explain");
       ex.appendChild(el("b", null, (ok ? "答對了！" : "正確答案是 " + LETTERS[q.answer]) + "｜詳解"));
+      if (TYPE_HINT[q.type]) ex.appendChild(el("span", "type-hint", q.type + "題：" + TYPE_HINT[q.type]));
       ex.appendChild(document.createTextNode(q.explain));
       li.appendChild(ex);
       ol.appendChild(li);
