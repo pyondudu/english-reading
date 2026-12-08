@@ -78,8 +78,12 @@ function doGet() {
 /** 家長可以先手動執行一次：建立工作表，並完成授權 */
 function setup() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
+  if (!ss) {
+    throw new Error("找不到試算表：這份程式要從試算表選單「擴充功能 → Apps Script」打開後貼上，不能在 script.google.com 另外新建。");
+  }
   ensureLogSheet(ss);
   ensureSummarySheet(ss);
+  Logger.log("完成：已建立「" + LOG_SHEET + "」和「" + SUMMARY_SHEET + "」工作表（試算表：" + ss.getName() + "）");
 }
 
 function ensureLogSheet(ss) {
