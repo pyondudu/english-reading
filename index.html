@@ -97,14 +97,15 @@
     </div>
 
     <div class="card" id="unknown-card">
-      <label for="unknown-input">這篇有幾個字看不懂？</label>
-      <div class="unknown-row">
-        <button type="button" class="btn secondary step" id="unk-minus" aria-label="減一">−</button>
-        <input id="unknown-input" type="number" inputmode="numeric" min="0" max="20" value="0">
-        <button type="button" class="btn secondary step" id="unk-plus" aria-label="加一">＋</button>
+      <div class="ask">這篇文章你看懂多少？</div>
+      <div class="levels" id="levels" role="radiogroup" aria-label="看懂程度">
+        <button type="button" class="level" data-v="0.25" role="radio">25%</button>
+        <button type="button" class="level" data-v="0.5" role="radio">50%</button>
+        <button type="button" class="level" data-v="0.75" role="radio">75%</button>
+        <button type="button" class="level" data-v="1" role="radio">100%</button>
       </div>
       <div class="row2">
-        <button class="btn primary" id="unk-send">送出</button>
+        <button class="btn primary" id="unk-send" disabled>送出</button>
         <button class="btn ghost" id="unk-skip">略過</button>
       </div>
     </div>

@@ -245,7 +245,7 @@
     hist.push(rec);
     save(KEY.history, hist);
 
-    // 先放進待傳佇列（看不懂的字數等學生填完再一起送）
+    // 先放進待傳佇列（看懂程度等學生選完再一起送）
     var payload = {
       passcode: CFG.PASSCODE || "",
       rid: rec.rid,
@@ -259,7 +259,7 @@
       correct: correct,
       wrongTypes: wrongTypes.join("、"),
       answers: rec.answers.map(function (a) { return LETTERS[a]; }).join(","),
-      unknownWords: ""
+      understood: ""
     };
     var queue = load(KEY.queue, []);
     queue.push(payload);
@@ -278,7 +278,7 @@
     $("res-attempt").textContent = "第 " + rec.attempt + " 次作答";
 
     $("unknown-card").hidden = false;
-    $("unknown-input").value = 0;
+    selectLevel(null);
     $("send-status").hidden = true;
 
     var ol = $("res-list");
@@ -331,43 +331,49 @@
     show("view-result");
   }
 
-  function clampUnknown(v) {
-    v = parseInt(v, 10);
-    if (isNaN(v)) v = 0;
-    return Math.min(20, Math.max(0, v));
+  var chosenLevel = null;
+  function selectLevel(v) {
+    chosenLevel = v;
+    Array.prototype.forEach.call(document.querySelectorAll("#levels .level"), function (btn) {
+      var on = v !== null && Number(btn.getAttribute("data-v")) === v;
+      btn.classList.toggle("selected", on);
+      btn.setAttribute("aria-checked", on ? "true" : "false");
+    });
+    $("unk-send").disabled = v === null;
   }
-  $("unk-minus").onclick = function () { $("unknown-input").value = Math.max(0, clampUnknown($("unknown-input").value) - 1); };
-  $("unk-plus").onclick = function () { $("unknown-input").value = Math.min(20, clampUnknown($("unknown-input").value) + 1); };
+  Array.prototype.forEach.call(document.querySelectorAll("#levels .level"), function (btn) {
+    btn.onclick = function () { selectLevel(Number(btn.getAttribute("data-v"))); };
+  });
 
   function finishUnknown(value) {
     var rid = quiz.rec.rid;
     var queue = load(KEY.queue, []);
-    queue.forEach(function (item) { if (item.rid === rid) item.unknownWords = value; });
+    queue.forEach(function (item) { if (item.rid === rid) item.understood = value; });
     save(KEY.queue, queue);
     $("unknown-card").hidden = true;
     var st = $("send-status");
     st.hidden = false;
     st.className = "send-status card";
-    st.textContent = "傳送中…";
+    st.textContent = "記錄中…";
     flushQueue().then(function () {
       var pending = load(KEY.queue, []).some(function (i) { return i.rid === rid; });
       if (!pending) {
         st.className = "send-status card ok";
-        st.textContent = "✓ 已傳給家長";
+        st.textContent = "✓ 已記錄";
       } else if (!CFG.SCRIPT_URL) {
         st.className = "send-status card wait";
-        st.textContent = "尚未設定試算表網址，紀錄先存在這台手機，設定好後會自動補傳。";
+        st.textContent = "紀錄先存在這台手機，下次開啟會自動補上。";
       } else {
         st.className = "send-status card wait";
-        st.textContent = "尚未傳送，下次開啟會自動補傳。";
+        st.textContent = "紀錄先存在這台手機，下次開啟會自動補上。";
       }
     });
   }
-  $("unk-send").onclick = function () { finishUnknown(clampUnknown($("unknown-input").value)); };
+  $("unk-send").onclick = function () { if (chosenLevel !== null) finishUnknown(chosenLevel); };
   $("unk-skip").onclick = function () { finishUnknown(""); };
 
   function leaveResult(next) {
-    // 沒填也沒略過就離開：照原樣（字數留空）送出
+    // 沒選也沒略過就離開：照原樣（看懂程度留空）送出
     if (!$("unknown-card").hidden) finishUnknown("");
     next();
   }
@@ -434,9 +440,7 @@
     var n = load(KEY.queue, []).length;
     if (!n || $("view-home").hidden) { bar.hidden = true; return; }
     bar.hidden = false;
-    bar.textContent = CFG.SCRIPT_URL
-      ? "有 " + n + " 筆紀錄尚未傳給家長，下次開啟會自動補傳。"
-      : "尚未設定試算表網址，有 " + n + " 筆紀錄先存在這台手機。";
+    bar.textContent = "有 " + n + " 筆紀錄先存在這台手機，下次開啟會自動補上。";
   }
 
   // ---------- 啟動 ----------

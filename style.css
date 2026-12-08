@@ -156,9 +156,15 @@ label { font-weight: 600; }
 .score-card { text-align: center; }
 .score { font-size: 3rem; font-weight: 800; line-height: 1.1; }
 .score .of { font-size: 1.3rem; color: var(--muted); margin-left: 4px; }
-.unknown-row { display: flex; gap: 10px; align-items: center; margin-top: 8px; }
-.unknown-row input { margin: 0; text-align: center; font-size: 1.3rem; }
-.unknown-row .step { flex: none; width: 56px; font-size: 1.4rem; padding: 0; }
+.ask { font-weight: 600; }
+.levels { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 10px; }
+.level {
+  font: inherit; font-weight: 700; color: var(--text);
+  min-height: 56px; border-radius: 12px; cursor: pointer;
+  background: var(--bg); border: 2px solid var(--line);
+  -webkit-tap-highlight-color: transparent;
+}
+.level.selected { border-color: var(--accent); background: var(--accent); color: var(--accent-text); }
 .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
 .row2.bottom { margin-top: 20px; }
 .send-status { font-size: 0.95rem; }

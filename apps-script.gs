@@ -13,7 +13,7 @@ const LOG_SHEET = "紀錄";
 const SUMMARY_SHEET = "每週摘要";
 const HEADERS = [
   "時間", "暱稱", "篇號", "篇名", "類型", "第幾次",
-  "用時（秒）", "答對題數", "錯題題型", "選的答案", "看不懂的字數", "rid"
+  "用時（秒）", "答對題數", "錯題題型", "選的答案", "看懂程度", "rid"
 ];
 const TYPES = ["主旨", "細節", "推論", "字義", "指涉", "計算", "圖表"];
 
@@ -60,10 +60,11 @@ function doPost(e) {
       toNum(data.correct),
       clean(data.wrongTypes),
       clean(data.answers),
-      data.unknownWords === "" || data.unknownWords == null ? "" : toNum(data.unknownWords),
+      data.understood === "" || data.understood == null ? "" : toNum(data.understood),
       rid
     ]);
     sheet.getRange(sheet.getLastRow(), 1).setNumberFormat("yyyy-mm-dd hh:mm");
+    sheet.getRange(sheet.getLastRow(), 11).setNumberFormat("0%");
     return reply("ok");
   } finally {
     lock.releaseLock();
@@ -103,16 +104,28 @@ function ensureLogSheet(ss) {
       }
     });
   }
+  // 舊版欄名「看不懂的字數」改成「看懂程度」
+  if (sheet.getRange(1, 11).getValue() === "看不懂的字數") {
+    sheet.getRange(1, 11).setValue("看懂程度");
+    sheet.getRange("K2:K").setNumberFormat("0%");
+  }
   return sheet;
 }
 
 function ensureSummarySheet(ss) {
   let sheet = ss.getSheetByName(SUMMARY_SHEET);
-  if (sheet) return sheet;
+  if (sheet) {
+    // 舊版欄名「平均看不懂字數」改成「平均看懂程度」
+    if (sheet.getRange("E1").getValue() === "平均看不懂字數") {
+      sheet.getRange("E1").setValue("平均看懂程度");
+      sheet.getRange("E2:E").setNumberFormat("0%");
+    }
+    return sheet;
+  }
   sheet = ss.insertSheet(SUMMARY_SHEET);
 
   const L = "'" + LOG_SHEET + "'!";
-  const head = ["週（從週一起）", "練習次數", "平均答對率", "平均用時", "平均看不懂字數"]
+  const head = ["週（從週一起）", "練習次數", "平均答對率", "平均用時", "平均看懂程度"]
     .concat(TYPES);
   sheet.getRange(1, 1, 1, head.length).setValues([head]).setFontWeight("bold");
   sheet.getRange(1, 6).setNote("以下各欄：該週這種題型答錯的題數");
@@ -145,7 +158,7 @@ function ensureSummarySheet(ss) {
   sheet.getRange("A2:A").setNumberFormat("yyyy-mm-dd");
   sheet.getRange("C2:C").setNumberFormat("0%");
   sheet.getRange("D2:D").setNumberFormat("[m]:ss");
-  sheet.getRange("E2:E").setNumberFormat("0.0");
+  sheet.getRange("E2:E").setNumberFormat("0%");
   sheet.setColumnWidth(1, 130);
   return sheet;
 }
