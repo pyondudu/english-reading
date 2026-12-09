@@ -70,36 +70,56 @@
     return Math.max.apply(null, list.map(function (h) { return h.correct; }));
   }
 
+  var DAILY = 2;   // 每天的練習篇數
+
+  // 從還沒做過的文章挑一篇；全部做過時改挑最佳成績最低的。exclude 裡的不挑
+  function pickOne(exclude) {
+    var rest = passages.filter(function (p) { return exclude.indexOf(p.id) < 0; });
+    if (!rest.length) return null;
+    var pool = rest.filter(function (p) { return bestOf(p.id) === null; });
+    if (!pool.length) {
+      var min = Math.min.apply(null, rest.map(function (p) { return bestOf(p.id); }));
+      pool = rest.filter(function (p) { return bestOf(p.id) === min; });
+    }
+    return pool[Math.floor(Math.random() * pool.length)].id;
+  }
+
   function pickToday() {
     var t = load(KEY.today, null);
-    if (t && t.date === todayKey() && byId[t.pid]) return t.pid;
-    var undone = passages.filter(function (p) { return bestOf(p.id) === null; });
-    var pool;
-    if (undone.length) {
-      pool = undone;
-    } else {
-      var min = Math.min.apply(null, passages.map(function (p) { return bestOf(p.id); }));
-      pool = passages.filter(function (p) { return bestOf(p.id) === min; });
+    var pids = [];
+    if (t && t.date === todayKey()) {
+      pids = (t.pids || (t.pid ? [t.pid] : [])).filter(function (id) { return byId[id]; });
     }
-    var pid = pool[Math.floor(Math.random() * pool.length)].id;
-    save(KEY.today, { date: todayKey(), pid: pid });
-    return pid;
+    while (pids.length < DAILY) {
+      var id = pickOne(pids);
+      if (!id) break;
+      pids.push(id);
+    }
+    save(KEY.today, { date: todayKey(), pids: pids });
+    return pids;
   }
 
   // ---------- 首頁 ----------
   function renderHome() {
     var name = load(KEY.name, "");
-    $("hello").textContent = name + "，今天也讀一篇吧！";
+    $("hello").textContent = name + "，今天讀兩篇吧！";
 
-    var pid = pickToday();
-    var p = byId[pid];
-    var doneToday = history().some(function (h) { return h.pid === pid && h.time.slice(0, 10) === todayKey(); });
-    $("today-label").textContent = doneToday ? "今天的練習（已完成 ✓）" : "今天的練習";
-    $("today-title").textContent = p.title;
-    var best = bestOf(pid);
-    $("today-meta").textContent = p.id + "｜" + p.genre + (best === null ? "｜新的一篇" : "｜最佳 " + best + "/5，再挑戰一次");
-    $("today-btn").textContent = doneToday ? "再做一次" : "開始今天的練習";
-    $("today-btn").onclick = function () { startQuiz(pid); };
+    var box = $("today-list");
+    box.innerHTML = "";
+    pickToday().forEach(function (pid, i) {
+      var p = byId[pid];
+      var doneToday = history().some(function (h) { return h.pid === pid && h.time.slice(0, 10) === todayKey(); });
+      var card = el("div", "card today");
+      card.appendChild(el("div", "label", "今天的練習 " + (i + 1) + (doneToday ? "（已完成 ✓）" : "")));
+      card.appendChild(el("div", "today-title", p.title));
+      var best = bestOf(pid);
+      card.appendChild(el("div", "muted small", p.id + "｜" + p.genre + (best === null ? "｜新的一篇" : "｜最佳 " + best + "/5，再挑戰一次")));
+      var btn = el("button", "btn block " + (doneToday ? "" : "primary"), doneToday ? "再做一次" : "開始練習 " + (i + 1));
+      btn.type = "button";
+      btn.onclick = function () { startQuiz(pid); };
+      card.appendChild(btn);
+      box.appendChild(card);
+    });
 
     // 個人紀錄
     var hist = history();

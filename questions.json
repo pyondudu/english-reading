@@ -301,6 +301,456 @@
         {"type": "推論", "q": "Why did Ray talk about basketball?", "options": ["He wanted Leo to play more basketball.", "He is a basketball player.", "He thinks reading is harder than basketball.", "To show that practicing a little often helps you get better."], "answer": 3, "explain": "Ray 說打籃球一個月打一次不會進步，用來說明閱讀也要每天練一點才會進步。"}
       ],
       "translation": "李奧很討厭閱讀。每次老師發英文故事給全班，他看到一行行長長的字就覺得累。「我永遠不可能讀得好。」他對自己說。\n\n有一天，他讀高中的表哥雷看到李奧只讀了兩行就放棄。「告訴你一個秘密，」雷說，「我以前也很討厭閱讀。」\n\n李奧不相信。雷可是會讀英文小說當娛樂的人。\n\n「是真的，」雷說，「但後來我找到一個訣竅。不要想看懂每一個字。先把整個故事讀一遍，只要抓到大意就好。然後再回頭，只查那些讓你看不懂的字。」\n\n雷也叫他每天讀一點短的東西，漫畫、運動報導，什麼都可以，只要是他喜歡的。「一天十五分鐘就夠了。就像打籃球，一個月打一次是不會進步的。」\n\n李奧試了。他從自己最愛的籃球的短文開始讀。第一週很辛苦，到了第二個月，他發現自己讀得比較快了，也不用那麼常查字典。\n\n下一次英文考試，李奧寫完閱讀題還剩下時間。他還是沒有愛上閱讀，但已經不再討厭它了。"
+    },
+    {
+      "id": "r21",
+      "title": "The Class Garden",
+      "genre": "校園生活",
+      "passage": "Last spring, Mr. Huang's class turned an empty corner behind the school library into a small garden. At first, many students did not want to help. \"It's too hot, and the dirt will make my shoes dirty,\" said Kevin.\n\nThe class made a plan. Every morning, two students watered the plants before the first bell. On Fridays, the whole class pulled weeds for twenty minutes during science class. Mr. Huang also taught them which plants needed a lot of sun and which liked shade.\n\nBy June, the garden had tomatoes, green beans, and sweet potatoes. The class gave some of the vegetables to the school kitchen, and the cooks made a soup with them for lunch. Everyone said it tasted better than usual.\n\nKevin was surprised most of all. Now he comes to school early, even on days when he doesn't need to water the plants. \"I want to see how much the beans have grown,\" he says with a smile.",
+      "vocab": [["empty", "空的"], ["dirt", "泥土"], ["water", "澆水"], ["weed", "雜草"], ["shade", "陰涼處"], ["vegetable", "蔬菜"], ["surprised", "驚訝的"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the reading mainly about?", "options": ["How to cook vegetable soup.", "Why Kevin does not like dirt.", "How a class started a garden and what happened.", "Mr. Huang's favorite plants."], "answer": 2, "explain": "全文從班上把空角落變成菜園開始，寫大家怎麼照顧、收成，以及 Kevin 的改變。A 煮湯只是其中一小段；B 只是第一段 Kevin 一開始說的話；D 文章沒提老師最喜歡什麼植物。"},
+        {"type": "細節", "q": "When did the whole class pull weeds?", "options": ["Every morning before the first bell.", "On Fridays during science class.", "After lunch every day.", "Only in June."], "answer": 1, "explain": "依據：On Fridays, the whole class pulled weeds for twenty minutes during science class. A 每天早上是兩位同學澆水，不是全班拔草；C、D 文章沒有提到。"},
+        {"type": "推論", "q": "How did Kevin's feelings about the garden change?", "options": ["He always loved gardening.", "He liked it at first, but later he got bored.", "He never cared about it.", "He did not want to help at first, but later he enjoyed it."], "answer": 3, "explain": "一開始 Kevin 嫌太熱、會弄髒鞋子；最後他沒輪到澆水也提早到校，想看豆子長多高，表示他後來很喜歡。A、C 和第一段不符；B 正好相反。"},
+        {"type": "指涉", "q": "In the third paragraph, what does “it” in “Everyone said it tasted better than usual” mean?", "options": ["The soup.", "The garden.", "The school kitchen.", "The library."], "answer": 0, "explain": "前一句說廚師用蔬菜煮了湯（made a soup）當午餐，接著說 it 比平常好吃，所以 it 指的是湯。菜園、廚房、圖書館都不能「吃起來」好吃。"},
+        {"type": "細節", "q": "Which vegetable is NOT mentioned in the reading?", "options": ["Tomatoes.", "Green beans.", "Carrots.", "Sweet potatoes."], "answer": 2, "explain": "依據：the garden had tomatoes, green beans, and sweet potatoes. 只有紅蘿蔔（carrots）沒有出現。"}
+      ],
+      "translation": "去年春天，黃老師的班級把學校圖書館後面一個空角落變成了小菜園。一開始，很多同學不想幫忙。「太熱了，而且泥土會把我的鞋子弄髒。」凱文說。\n\n全班訂了一個計畫：每天早上打第一次鐘之前，由兩位同學幫植物澆水；每個星期五的自然課，全班一起拔草二十分鐘。黃老師也教大家哪些植物需要很多陽光、哪些喜歡陰涼的地方。\n\n到了六月，菜園裡長出了番茄、四季豆和地瓜。班上把一些蔬菜送給學校廚房，廚師用它們煮了湯當午餐。大家都說這湯比平常好喝。\n\n最驚訝的是凱文。現在就算不用輪到他澆水，他也會提早到學校。「我想看看豆子長多高了。」他笑著說。"
+    },
+    {
+      "id": "r22",
+      "title": "Lakeside Talent Show",
+      "genre": "海報／計算",
+      "passage": "TALENT SHOW — Lakeside Junior High\n\nCan you sing, dance, tell jokes, or do magic? Show everyone what you can do!\n\n• Date: Friday, December 18\n• Time: 2:00 p.m. to 4:00 p.m.\n• Place: School Hall\n• Sign up: Room 105, before 4:30 p.m. on Monday, December 14\n\nRules:\n• You may perform alone or in a group of up to six people.\n• Each act must be five minutes or shorter.\n• If you need music, bring it on a USB drive to Room 105 by Wednesday, December 16.\n• No fire or animals on the stage, please.\n\nThree teachers will choose the winners. First prize is a NT$1,000 bookstore card. Second and third prizes are movie tickets for the whole group.\n\nDon't want to perform? You can still help with the lights and sound. Ask Ms. Chen in Room 105.",
+      "vocab": [["talent show", "才藝表演"], ["magic", "魔術"], ["perform", "表演"], ["act", "（一個）表演節目"], ["stage", "舞台"], ["prize", "獎品"], ["winner", "得獎者"]],
+      "questions": [
+        {"type": "主旨", "q": "What is this poster for?", "options": ["To sell movie tickets.", "To invite students to take part in a talent show.", "To find a new music teacher.", "To tell students about a magic class."], "answer": 1, "explain": "海報標題是 TALENT SHOW，並寫「Show everyone what you can do!」以及報名方式，目的是邀請同學參加才藝表演。電影票只是獎品；海報沒提到找音樂老師或魔術課。"},
+        {"type": "圖表", "q": "By what day must students bring their music to Room 105?", "options": ["Monday, December 14.", "Friday, December 18.", "Wednesday, December 16.", "Tuesday, December 15."], "answer": 2, "explain": "依據：bring it on a USB drive to Room 105 by Wednesday, December 16. 12 月 14 日星期一是報名截止日；12 月 18 日星期五是表演當天。"},
+        {"type": "計算", "q": "The show is two hours long. If every act uses the full five minutes and there are no breaks, how many acts can there be at most?", "options": ["24.", "12.", "20.", "30."], "answer": 0, "explain": "下午 2:00 到 4:00 是 2 小時 = 120 分鐘。120 ÷ 5 = 24，最多 24 個節目。"},
+        {"type": "推論", "q": "Lily and seven friends want to dance together. What does the poster tell them?", "options": ["All eight of them can perform in one act.", "They must perform in the morning.", "They should bring a dog on the stage.", "No more than six of them can be in one act."], "answer": 3, "explain": "Lily 加七位朋友共 8 人。規則寫 a group of up to six people，一組最多 6 人，所以不能 8 個人一起表演。表演在下午；舞台上不能有動物。"},
+        {"type": "細節", "q": "What can students do if they don't want to perform?", "options": ["Sell tickets.", "Help with the lights and sound.", "Choose the winners.", "Bring food for everyone."], "answer": 1, "explain": "依據：Don't want to perform? You can still help with the lights and sound. 選出得獎者的是三位老師；賣票和帶食物都沒有提到。"}
+      ],
+      "translation": "才藝表演——湖畔國中\n\n你會唱歌、跳舞、講笑話或變魔術嗎？秀給大家看看你會什麼吧！\n\n• 日期：12 月 18 日星期五\n• 時間：下午 2:00 到 4:00\n• 地點：學校禮堂\n• 報名：12 月 14 日星期一下午 4:30 前到 105 教室\n\n規則：\n• 可以個人表演，也可以組隊，一組最多六人。\n• 每個節目不能超過五分鐘。\n• 如果需要音樂，請在 12 月 16 日星期三前用 USB 隨身碟帶到 105 教室。\n• 舞台上請勿用火，也不能帶動物。\n\n由三位老師選出得獎者。第一名獎品是 1,000 元書店禮券；第二、三名獎品是全組的電影票。\n\n不想上台表演嗎？你還是可以來幫忙燈光和音響。請洽 105 教室的陳老師。"
+    },
+    {
+      "id": "r23",
+      "title": "Happy Noodle House",
+      "genre": "菜單／計算",
+      "passage": "Happy Noodle House — Menu\n\nWelcome! Our noodles are made by hand every morning, and our beef soup is cooked for eight hours.\n\nNoodles\n• Beef noodle soup: NT$150\n• Chicken noodle soup: NT$120\n• Vegetable noodles: NT$100\n• Want it spicy? Add NT$10 to any noodle dish.\n\nSide dishes\n• Dumplings (8 pieces): NT$80\n• Green salad: NT$60\n\nDrinks\n• Black tea: NT$30\n• Fresh orange juice: NT$50\n\nSpecial offers:\n• Lunch set (11:00 a.m.–2:00 p.m.): any noodle dish + a black tea, NT$20 off.\n• After 5:00 p.m., students with a student card get 10% off the total bill.\n• We are closed on Tuesdays.",
+      "vocab": [["menu", "菜單"], ["beef", "牛肉"], ["dumpling", "水餃"], ["side dish", "小菜"], ["fresh", "新鮮的"], ["offer", "優惠"], ["bill", "帳單"]],
+      "questions": [
+        {"type": "細節", "q": "Which is the cheapest noodle dish?", "options": ["Beef noodle soup.", "Chicken noodle soup.", "Vegetable noodles.", "Dumplings."], "answer": 2, "explain": "麵類有牛肉麵 150 元、雞湯麵 120 元、蔬菜麵 100 元，蔬菜麵最便宜。水餃是小菜，不是麵類。"},
+        {"type": "計算", "q": "At 12:30 p.m., Amy orders a lunch set with chicken noodle soup. How much does she pay?", "options": ["NT$150.", "NT$130.", "NT$120.", "NT$110."], "answer": 1, "explain": "12:30 在午餐套餐時段（11:00–2:00）。雞湯麵 120 + 紅茶 30 = 150，再減 20，付 130 元。"},
+        {"type": "計算", "q": "At 6:00 p.m., Ben shows his student card and orders beef noodle soup and dumplings. How much does he pay?", "options": ["NT$207.", "NT$230.", "NT$210.", "NT$200."], "answer": 0, "explain": "牛肉麵 150 + 水餃 80 = 230。下午 5 點後學生打九折：230 × 0.9 = 207 元。"},
+        {"type": "推論", "q": "Tom wants to eat at Happy Noodle House next Tuesday. What will probably happen?", "options": ["He will get a free drink.", "He will get 10% off.", "He can only order a salad.", "He will find the restaurant closed."], "answer": 3, "explain": "菜單最後一行：We are closed on Tuesdays. 星期二沒營業，所以 Tom 去了會發現店沒開。其他優惠都沒有寫星期二會有。"},
+        {"type": "主旨", "q": "What kind of reading is this?", "options": ["A cooking recipe.", "A restaurant menu.", "A shopping list.", "A school notice."], "answer": 1, "explain": "標題就寫 Menu，內容列出餐點價格和優惠，是餐廳的菜單。食譜會寫做法；購物清單不會有價格優惠；這也不是學校公告。"}
+      ],
+      "translation": "快樂麵館——菜單\n\n歡迎光臨！我們的麵條每天早上手工製作，牛肉湯熬煮八小時。\n\n麵類\n• 牛肉麵：150 元\n• 雞湯麵：120 元\n• 蔬菜麵：100 元\n• 想吃辣嗎？任何麵類加 10 元。\n\n小菜\n• 水餃（8 顆）：80 元\n• 生菜沙拉：60 元\n\n飲料\n• 紅茶：30 元\n• 鮮榨柳橙汁：50 元\n\n優惠：\n• 午餐套餐（上午 11:00–下午 2:00）：任一麵類＋一杯紅茶，減 20 元。\n• 下午 5:00 以後，出示學生證的學生整筆帳單打九折。\n• 每週二公休。"
+    },
+    {
+      "id": "r24",
+      "title": "Why Does Ice Float?",
+      "genre": "科學知識",
+      "passage": "If you put ice cubes into a glass of water, they float at the top. This may seem strange. Ice is solid, so shouldn't it be heavier than water?\n\nMost things get smaller when they get colder. For most materials, a cup of the solid is heavier than a cup of the liquid. Water is different. When water cools down to about 4°C, it takes up the smallest space. If it gets colder than that, it starts to grow bigger. When it freezes at 0°C, it becomes about 9% bigger. So a cup of ice is lighter than a cup of water, and that is why ice floats.\n\nThis is very important for life on earth. In winter, ice forms on the top of lakes and covers them like a blanket. The water under the ice stays above freezing, so fish and other animals can live there until spring. If ice sank, many lakes would freeze from the bottom up, and much of the life in them could die.",
+      "vocab": [["float", "漂浮"], ["solid", "固體；固體的"], ["liquid", "液體"], ["material", "材料；物質"], ["freeze", "結冰"], ["blanket", "毯子"], ["sink", "下沉（過去式 sank）"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the reading mainly about?", "options": ["Why ice floats and why that matters.", "Where fish go in winter.", "How to make ice cubes.", "Why lakes are cold."], "answer": 0, "explain": "第一、二段解釋冰為什麼會浮，第三段說明這件事對湖裡的生物很重要。B、D 只是第三段的一部分；C 文章沒有教怎麼做冰塊。"},
+        {"type": "細節", "q": "At about what temperature does water take up the smallest space?", "options": ["9°C.", "0°C.", "100°C.", "4°C."], "answer": 3, "explain": "依據：When water cools down to about 4°C, it takes up the smallest space. 0°C 是結冰的溫度；9 是變大的百分比，不是溫度。"},
+        {"type": "計算", "q": "Water becomes about 9% bigger when it freezes. If you freeze 100 mL of water, about how much ice will you get?", "options": ["91 mL.", "100 mL.", "109 mL.", "190 mL."], "answer": 2, "explain": "大約變大 9%：100 × 9% = 9，100 + 9 = 109 毫升。"},
+        {"type": "推論", "q": "Why does the writer say ice covers lakes “like a blanket”?", "options": ["Because ice is soft.", "Because ice keeps the water under it from getting too cold.", "Because people sleep on the ice.", "Because ice has many colors."], "answer": 1, "explain": "毯子能保暖。下一句說冰下面的水保持在冰點以上，魚可以活到春天，所以作者是說冰像毯子一樣讓下面的水不會太冷。冰並不軟，也沒有人睡在上面。"},
+        {"type": "細節", "q": "What happens to most materials when they get colder?", "options": ["They get bigger.", "They get smaller.", "They change color.", "They start to float."], "answer": 1, "explain": "依據：Most things get smaller when they get colder. 水是例外，在 4°C 以下會變大。"}
+      ],
+      "translation": "如果把冰塊放進一杯水裡，冰塊會浮在上面。這好像有點奇怪：冰是固體，不是應該比水重嗎？\n\n大部分的東西變冷時會變小。對大多數物質來說，一杯固體比一杯液體重。水卻不一樣。水冷到大約 4°C 時，佔的空間最小；再冷下去，它反而開始變大。到了 0°C 結冰時，體積大約會變大 9%。所以一杯冰比一杯水輕，這就是冰會浮起來的原因。\n\n這件事對地球上的生命非常重要。冬天時，冰在湖面形成，像一條毯子一樣蓋住湖。冰下面的水保持在冰點以上，所以魚和其他動物可以在那裡活到春天。如果冰會下沉，很多湖就會從底部開始結冰，湖裡大部分的生物可能都會死掉。"
+    },
+    {
+      "id": "r25",
+      "title": "A Letter to the Bus Driver",
+      "genre": "書信",
+      "passage": "Dear Mr. Wu,\n\nMy name is Grace Lin, and I am in Class 8B at Riverside Junior High. I take your bus, Number 27, to school every morning.\n\nLast Thursday, I was in a hurry and left my backpack on the bus. My math homework, my wallet, and my grandma's old watch were all in it. I was so worried that I couldn't listen in class. Then, at noon, the school office called me. You had found my backpack and brought it to the school during your lunch break!\n\nWhen I opened it, everything was still there. The watch means a lot to me because Grandma gave it to me before she moved to Canada.\n\nI wanted to thank you in person, but I didn't see you on the bus on Friday or Monday. So I am writing this letter and giving it to the bus company. I hope it gets to you.\n\nThank you for being so kind.\n\nBest wishes,\nGrace",
+      "vocab": [["in a hurry", "匆忙"], ["backpack", "背包"], ["wallet", "錢包"], ["worried", "擔心的"], ["office", "辦公室"], ["in person", "親自"], ["company", "公司"]],
+      "questions": [
+        {"type": "主旨", "q": "Why did Grace write this letter?", "options": ["To ask for a new bus route.", "To thank the bus driver for returning her backpack.", "To tell Mr. Wu about her grandma.", "To say sorry for being late."], "answer": 1, "explain": "信中說吳先生撿到她的背包並送到學校，最後寫 Thank you for being so kind，寫信是為了道謝。奶奶只是說明手錶的來歷；她沒有要求新路線，也沒有為遲到道歉。"},
+        {"type": "細節", "q": "Which thing was NOT in Grace's backpack?", "options": ["Her math homework.", "Her wallet.", "Her grandma's watch.", "Her cellphone."], "answer": 3, "explain": "依據：My math homework, my wallet, and my grandma's old watch were all in it. 沒有提到手機。"},
+        {"type": "推論", "q": "Why couldn't Grace listen in class that morning?", "options": ["She was worried about her lost backpack.", "She was sick.", "She was sleepy.", "She didn't like math."], "answer": 0, "explain": "依據：I was so worried that I couldn't listen in class. 她因為背包掉了而擔心，所以無法專心上課。文章沒有說她生病、想睡或不喜歡數學。"},
+        {"type": "指涉", "q": "In the fifth paragraph, what does “it” in “I hope it gets to you” mean?", "options": ["The backpack.", "The bus.", "This letter.", "The watch."], "answer": 2, "explain": "前一句說：I am writing this letter and giving it to the bus company. 她希望這封信能轉到吳先生手上，所以 it 是這封信。"},
+        {"type": "推論", "q": "Why is the watch special to Grace?", "options": ["It was very expensive.", "It was a gift from her grandma.", "She won it in a contest.", "Mr. Wu gave it to her."], "answer": 1, "explain": "依據：The watch means a lot to me because Grandma gave it to me before she moved to Canada. 手錶是奶奶送的，所以對她很重要。文章沒有說它很貴或是比賽贏來的。"}
+      ],
+      "translation": "親愛的吳先生：\n\n我叫林葛瑞絲，是河濱國中八年 B 班的學生。我每天早上都搭您開的 27 號公車上學。\n\n上星期四，我太匆忙，把背包忘在公車上了。我的數學作業、錢包，還有奶奶的舊手錶都在裡面。我擔心到上課都聽不進去。結果中午時，學校辦公室打電話給我：您撿到了我的背包，還利用午休時間送到學校來！\n\n我打開背包時，東西全都還在。那支手錶對我意義重大，因為那是奶奶搬去加拿大之前送給我的。\n\n我本來想當面向您道謝，可是星期五和星期一都沒有在公車上看到您。所以我寫了這封信，交給公車公司，希望能轉到您手上。\n\n謝謝您這麼好心。\n\n祝 平安\n葛瑞絲"
+    },
+    {
+      "id": "r26",
+      "title": "The Night the Lights Went Out",
+      "genre": "日記",
+      "passage": "Saturday, December 5\n\nTonight, at about 7:30, all the lights in our building suddenly went out. The TV, the fridge, and the Wi-Fi stopped, too. My little brother started to cry because he was afraid of the dark.\n\nDad found some candles, and Mom lit them on the dining table. We couldn't play video games or look at our phones, so we sat together and talked. Dad told us funny stories about when he was a boy in the countryside. He said his family didn't have a TV until he was ten! Then we played a guessing game with shadows on the wall. My brother made a rabbit with his hands, and he stopped crying.\n\nThe power came back at 9:15. Everyone cheered, but to be honest, I felt a little sad. It was the best evening our family has had in a long time. Maybe we should have a \"no-screen night\" every week.",
+      "vocab": [["suddenly", "突然"], ["fridge", "冰箱"], ["candle", "蠟燭"], ["countryside", "鄉下"], ["shadow", "影子"], ["power", "電力"], ["cheer", "歡呼"], ["screen", "螢幕"]],
+      "questions": [
+        {"type": "主旨", "q": "What is this diary mainly about?", "options": ["How to make shadow animals.", "Dad's life in the countryside.", "A family evening without electricity that the writer enjoyed.", "Why the power went out."], "answer": 2, "explain": "日記寫停電的晚上全家點蠟燭聊天、玩影子遊戲，作者覺得是很久以來最棒的晚上。A、B 只是當晚的一部分；D 文章沒有說停電原因。"},
+        {"type": "計算", "q": "How long was the power out?", "options": ["1 hour and 15 minutes.", "1 hour and 45 minutes.", "2 hours and 15 minutes.", "1 hour and 30 minutes."], "answer": 1, "explain": "大約 7:30 停電，9:15 恢復。7:30 到 9:00 是 1 小時 30 分，再加 15 分鐘，共 1 小時 45 分。"},
+        {"type": "細節", "q": "What did the writer's brother make with his hands?", "options": ["A rabbit.", "A dog.", "A bird.", "A cat."], "answer": 0, "explain": "依據：My brother made a rabbit with his hands, and he stopped crying."},
+        {"type": "推論", "q": "Why did the writer feel a little sad when the power came back?", "options": ["He was afraid of the dark.", "His phone was broken.", "He lost the guessing game.", "The special family time was over."], "answer": 3, "explain": "作者說那是全家很久以來最棒的晚上，還想每週來一次「無螢幕之夜」，可見他難過是因為電來了，大家又會各自看螢幕，這段特別的家庭時光結束了。怕黑的是弟弟；文章沒提手機壞掉或輸了遊戲。"},
+        {"type": "字義", "q": "What does “to be honest” mean in the last paragraph?", "options": ["To be angry.", "To be polite.", "To tell the truth.", "To be quick."], "answer": 2, "explain": "大家都在歡呼，作者卻說 to be honest, I felt a little sad，意思是「老實說」，說出自己真正的感覺。"}
+      ],
+      "translation": "12 月 5 日 星期六\n\n今晚大約 7:30，我們大樓的燈突然全部熄了。電視、冰箱和 Wi-Fi 也都停了。我弟弟怕黑，就哭了起來。\n\n爸爸找出一些蠟燭，媽媽把它們點在餐桌上。我們不能打電動，也不能看手機，所以就坐在一起聊天。爸爸講了他小時候住在鄉下的趣事。他說他家一直到他十歲才有電視！接著我們玩牆上的影子猜謎遊戲。弟弟用手比了一隻兔子，就不哭了。\n\n9:15 電來了。大家都歡呼，可是老實說，我覺得有點難過。這是我們家很久以來最棒的一個晚上。也許我們應該每週來一次「無螢幕之夜」。"
+    },
+    {
+      "id": "r27",
+      "title": "A Gift for My Sister",
+      "genre": "對話",
+      "passage": "Mia: Leo, my sister's birthday is next Sunday. Can you help me choose a gift?\nLeo: Sure. What does she like?\nMia: She loves drawing. She likes music, too, but she already has lots of headphones.\nLeo: How about colored pencils? This set has 48 colors, and it's NT$450.\nMia: It's nice, but I only have NT$400.\nLeo: Look, this smaller set has 36 colors. It's NT$320.\nMia: Then I'd have NT$80 left. Maybe I can buy a birthday card, too.\nLeo: The cards are over there. They're NT$50 each.\nMia: Great. And you? Are you coming to her party?\nLeo: I'd love to, but I have a basketball game that afternoon. I'll send her a message.\nMia: OK. I'll tell her you said happy birthday.",
+      "vocab": [["choose", "選擇"], ["gift", "禮物"], ["headphones", "耳機"], ["colored pencil", "色鉛筆"], ["set", "一組；一套"], ["left", "剩下的"], ["message", "訊息"]],
+      "questions": [
+        {"type": "主旨", "q": "What are Mia and Leo mainly talking about?", "options": ["Mia's drawing class.", "Headphones.", "A birthday gift for Mia's sister.", "A basketball game."], "answer": 2, "explain": "第一句 Mia 就請 Leo 幫忙挑姊姊的生日禮物，後面都在討論要買什麼。籃球賽和耳機只是順帶提到。"},
+        {"type": "計算", "q": "Mia buys the 36-color set and one birthday card. How much money will she have left?", "options": ["NT$80.", "NT$30.", "NT$50.", "NT$0."], "answer": 1, "explain": "她有 400 元。36 色那組 320 元，卡片一張 50 元：400 − 320 − 50 = 30 元。80 元是只買色鉛筆時剩下的錢。"},
+        {"type": "推論", "q": "Why doesn't Mia buy headphones for her sister?", "options": ["Her sister already has lots of them.", "They are too expensive.", "Leo doesn't like them.", "The store doesn't sell them."], "answer": 0, "explain": "依據：she already has lots of headphones. 已經有很多副了，就不必再買。對話沒有提到耳機的價格或店裡有沒有賣。"},
+        {"type": "細節", "q": "Why can't Leo go to the party?", "options": ["He is sick.", "He has to study.", "He doesn't know Mia's sister.", "He has a basketball game."], "answer": 3, "explain": "依據：I'd love to, but I have a basketball game that afternoon."},
+        {"type": "細節", "q": "How many colors are there in the set that Mia can buy?", "options": ["36.", "48.", "24.", "12."], "answer": 0, "explain": "48 色那組要 450 元，她只有 400 元買不起；36 色那組 320 元，她買得起。"}
+      ],
+      "translation": "米亞：里歐，我姊姊下星期天生日，你可以幫我挑禮物嗎？\n里歐：好啊，她喜歡什麼？\n米亞：她很愛畫畫。她也喜歡音樂，可是她已經有很多副耳機了。\n里歐：色鉛筆怎麼樣？這組有 48 色，450 元。\n米亞：很不錯，可是我只有 400 元。\n里歐：你看，這組小一點的有 36 色，320 元。\n米亞：那我還會剩 80 元，也許還可以買一張生日卡。\n里歐：卡片在那邊，一張 50 元。\n米亞：太好了。那你呢？你會來她的派對嗎？\n里歐：我很想去，可是那天下午我有籃球比賽。我會傳訊息給她。\n米亞：好，我會跟她說你祝她生日快樂。"
+    },
+    {
+      "id": "r28",
+      "title": "The Wrong Umbrella",
+      "genre": "故事",
+      "passage": "It was raining hard when Daniel left the library. He took a black umbrella from the umbrella stand and hurried to the bus stop.\n\nOn the bus, he opened the umbrella to shake off the water and noticed something strange. There was a small name tag on the handle: \"Mrs. Kao.\" This was not his umbrella! His had a broken part on one side, but this one was perfect.\n\nDaniel felt terrible. The owner was probably standing at the library door now, looking at the rain and wondering where her umbrella had gone. He got off at the next stop, crossed the street, and took a bus back.\n\nWhen he walked into the library, an old woman was standing by the umbrella stand. She was holding a black umbrella with a broken side. \"I think this is yours,\" she said with a smile. \"And I think that one is mine.\"\n\nThey laughed and changed umbrellas. Mrs. Kao was a retired teacher who lived in Daniel's neighborhood. Since that day, they often wave to each other on the street.",
+      "vocab": [["umbrella stand", "傘架"], ["hurry", "匆忙趕去"], ["shake off", "甩掉"], ["handle", "把手"], ["owner", "主人；物主"], ["retired", "退休的"], ["neighborhood", "社區；附近"], ["wave", "揮手"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the story mainly about?", "options": ["How to fix a broken umbrella.", "A boy who took the wrong umbrella and brought it back.", "A long bus trip on a rainy day.", "Mrs. Kao's life as a teacher."], "answer": 1, "explain": "故事寫 Daniel 拿錯傘，發現後搭車回圖書館換回來，還因此認識了高太太。A、C、D 都只是小細節或沒有提到。"},
+        {"type": "細節", "q": "How did Daniel know the umbrella was not his?", "options": ["It was a different color.", "It was too small.", "It had a name tag, and it was not broken.", "The bus driver told him."], "answer": 2, "explain": "依據：There was a small name tag on the handle... His had a broken part on one side, but this one was perfect. 兩把傘都是黑色，所以不是顏色不同。"},
+        {"type": "推論", "q": "Why did Daniel feel terrible?", "options": ["He thought the owner had no umbrella in the rain.", "He missed his bus.", "He lost his library card.", "His own umbrella was broken."], "answer": 0, "explain": "下一句說傘的主人可能正站在圖書館門口看著雨，不知道傘去哪了。他覺得很糟，是因為害別人沒傘可撐。"},
+        {"type": "指涉", "q": "In the fourth paragraph, what does “that one” in “I think that one is mine” mean?", "options": ["The umbrella stand.", "The bus.", "The library.", "The umbrella Daniel was holding."], "answer": 3, "explain": "高太太拿著 Daniel 那把壞掉的傘說「這把是你的」，接著說「那把是我的」，指的是 Daniel 手上拿錯的那把傘。"},
+        {"type": "推論", "q": "What kind of person is Daniel?", "options": ["Lazy.", "Honest.", "Rude.", "Shy."], "answer": 1, "explain": "他發現拿錯傘，馬上下車、搭車回去把傘還給主人，表示他很誠實。他特地回去，並不懶惰；文章也沒有寫他沒禮貌或害羞。"}
+      ],
+      "translation": "丹尼爾離開圖書館時，雨下得很大。他從傘架上拿了一把黑傘，就匆忙趕去公車站。\n\n在公車上，他把傘打開甩掉水，卻發現一件奇怪的事：傘柄上有一張小名牌，寫著「高太太」。這不是他的傘！他的傘有一邊壞掉了，這把卻完好無缺。\n\n丹尼爾覺得很糟糕。傘的主人現在大概正站在圖書館門口，看著外面的雨，不知道自己的傘跑哪去了。他在下一站下車，過馬路，搭公車回去。\n\n他走進圖書館時，一位老太太正站在傘架旁，手上拿著一把一邊壞掉的黑傘。「我想這把是你的，」她笑著說，「而那把應該是我的。」\n\n他們笑著把傘換了回來。原來高太太是一位退休老師，就住在丹尼爾家附近。從那天起，他們在街上遇到時常會互相揮手打招呼。"
+    },
+    {
+      "id": "r29",
+      "title": "Christmas Around the World",
+      "genre": "文化",
+      "passage": "Christmas is on December 25, but people celebrate it in very different ways.\n\nIn Australia, Christmas comes in the middle of summer. Instead of sitting by a warm fire, many families go to the beach or have a barbecue in the backyard. You might even see Santa wearing shorts!\n\nIn Japan, only a small number of people are Christians, but Christmas is still popular. One interesting custom is eating fried chicken on Christmas Eve. Some fast-food restaurants are so busy that people order their chicken weeks before.\n\nThe Philippines may have the longest Christmas season in the world. People start playing Christmas songs and putting up lights in September, and the celebration goes on until early January.\n\nIn Norway, some families hide all their brooms on Christmas Eve. An old story says that bad witches come out that night and look for brooms to ride.\n\nDifferent places, different customs, but the same happy feeling.",
+      "vocab": [["celebrate", "慶祝"], ["barbecue", "烤肉"], ["backyard", "後院"], ["Christian", "基督徒"], ["custom", "習俗"], ["celebration", "慶祝活動"], ["broom", "掃帚"], ["witch", "女巫"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the reading mainly about?", "options": ["Why Christmas is on December 25.", "How to cook fried chicken.", "What Santa wears in summer.", "How people in different countries celebrate Christmas."], "answer": 3, "explain": "文章依序介紹澳洲、日本、菲律賓、挪威過聖誕節的方式，最後說「地方不同、習俗不同，但一樣快樂」。B、C 都只是其中一個小細節。"},
+        {"type": "細節", "q": "In which country do people start the Christmas season in September?", "options": ["Australia.", "Japan.", "The Philippines.", "Norway."], "answer": 2, "explain": "依據：The Philippines... People start playing Christmas songs and putting up lights in September."},
+        {"type": "推論", "q": "Why do many Australians go to the beach at Christmas?", "options": ["Because it is summer there in December.", "Because Santa lives near the beach.", "Because fires are not allowed at Christmas.", "Because the beach is free on that day."], "answer": 0, "explain": "文章說澳洲的聖誕節在夏天中間，天氣熱，所以很多人去海邊而不是坐在火爐旁。B、C、D 文章都沒有提到。"},
+        {"type": "細節", "q": "Why do some families in Norway hide their brooms on Christmas Eve?", "options": ["They want to clean the house the next day.", "An old story says witches look for brooms that night.", "Children use them to play games.", "They give them as gifts."], "answer": 1, "explain": "依據：An old story says that bad witches come out that night and look for brooms to ride."},
+        {"type": "字義", "q": "What does “custom” mean in this reading?", "options": ["A kind of food.", "A type of store.", "Something that people in a place usually do.", "A holiday song."], "answer": 2, "explain": "One interesting custom is eating fried chicken on Christmas Eve. 平安夜吃炸雞是當地人通常會做的事，所以 custom 是「習俗」。最後一句 different customs 也是這個意思。"}
+      ],
+      "translation": "聖誕節在 12 月 25 日，但各地的人慶祝的方式很不一樣。\n\n在澳洲，聖誕節正好在夏天。很多家庭不是坐在溫暖的火爐邊，而是去海邊或在後院烤肉。你甚至可能看到穿短褲的聖誕老人！\n\n在日本，基督徒只佔少數，但聖誕節還是很受歡迎。一個有趣的習俗是平安夜吃炸雞。有些速食店忙到大家要在好幾週前就先訂好炸雞。\n\n菲律賓可能有全世界最長的聖誕季。人們九月就開始播聖誕歌、掛燈飾，慶祝活動一直持續到一月初。\n\n在挪威，有些家庭會在平安夜把所有掃帚藏起來。一個古老的故事說，那天晚上壞女巫會出來找掃帚騎。\n\n地方不同，習俗不同，但都是一樣快樂的心情。"
+    },
+    {
+      "id": "r30",
+      "title": "The Real Cost of Cheap Clothes",
+      "genre": "環境",
+      "passage": "Many young people love buying new clothes. Some stores sell T-shirts for less than NT$200, and they bring in new styles almost every week. This is called \"fast fashion.\"\n\nBut cheap clothes can have a high cost for the earth. Making one cotton T-shirt can use about 2,700 liters of water. That's enough drinking water for one person for two and a half years. Many clothes are also made from plastic materials. When we wash them, tiny pieces of plastic go into rivers and the sea.\n\nWhat's worse, many people wear their clothes only a few times before they throw them away. Around the world, about one truck of old clothes is burned or buried every second.\n\nSo what can you do? Buy fewer clothes and choose ones you really like. Take care of them so they last longer. Swap clothes with friends, buy secondhand, or give old clothes to people who need them. Your closet can help the planet.",
+      "vocab": [["fashion", "時尚；流行服飾"], ["cotton", "棉"], ["liter", "公升"], ["plastic", "塑膠"], ["bury", "掩埋"], ["swap", "交換"], ["secondhand", "二手的"], ["closet", "衣櫥"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the reading mainly about?", "options": ["The problems of fast fashion and what we can do.", "How to wash clothes the right way.", "Where to buy cheap T-shirts.", "Why cotton is better than plastic."], "answer": 0, "explain": "前三段說快時尚對地球造成的問題（用水、塑膠、丟棄衣服），最後一段建議我們可以怎麼做。B、C、D 都不是文章重點。"},
+        {"type": "細節", "q": "About how much water can it take to make one cotton T-shirt?", "options": ["200 liters.", "2,700 liters.", "27,000 liters.", "270 liters."], "answer": 1, "explain": "依據：Making one cotton T-shirt can use about 2,700 liters of water. 200 是 T 恤價格（NT$200），不是水量。"},
+        {"type": "計算", "q": "About how much water can it take to make three cotton T-shirts?", "options": ["2,700 liters.", "5,400 liters.", "9,000 liters.", "8,100 liters."], "answer": 3, "explain": "一件約 2,700 公升，三件就是 2,700 × 3 = 8,100 公升。"},
+        {"type": "推論", "q": "Which person is doing what the writer suggests?", "options": ["Kai buys a new T-shirt every week.", "Ruby swaps clothes with her cousin.", "Sam throws away a jacket after wearing it twice.", "Nina buys clothes only because they are cheap."], "answer": 1, "explain": "最後一段建議 Swap clothes with friends（和別人交換衣服），Ruby 和表姊妹交換衣服符合建議。A、C、D 正是文章說的問題行為。"},
+        {"type": "字義", "q": "What does “secondhand” mean in the last paragraph?", "options": ["Very expensive.", "Made by hand.", "Used by someone before.", "Only for two people."], "answer": 2, "explain": "buy secondhand 和交換衣服、送出舊衣放在一起，都是讓衣服繼續被使用的方法，所以 secondhand 是「別人用過的、二手的」。"}
+      ],
+      "translation": "很多年輕人喜歡買新衣服。有些店的 T 恤不到 200 元，而且幾乎每週都推出新款式。這叫做「快時尚」。\n\n但是便宜的衣服可能讓地球付出很高的代價。做一件棉質 T 恤大約要用掉 2,700 公升的水，夠一個人喝兩年半。很多衣服也是用塑膠材料做的，我們洗這些衣服時，細小的塑膠碎片會流進河川和海洋。\n\n更糟的是，很多人衣服只穿幾次就丟掉了。全世界每一秒鐘，大約就有一卡車的舊衣服被燒掉或掩埋。\n\n那你可以做什麼呢？少買一點衣服，挑自己真正喜歡的；好好保養，讓衣服穿得更久；和朋友交換衣服、買二手衣，或把舊衣服送給需要的人。你的衣櫥也能幫助地球。"
+    },
+    {
+      "id": "r31",
+      "title": "After the School Bell",
+      "genre": "調查／圖表",
+      "passage": "Sunrise Junior High asked 200 eighth graders one question: \"What do you usually do after school on weekdays?\" Each student chose one answer. Here are the results:\n\n• Go to cram school: 38%\n• Play sports: 22%\n• Play video games or use phones: 18%\n• Do homework at home: 12%\n• Help at home or with the family business: 6%\n• Other: 4%\n\nThe teachers were not surprised that cram school was the top answer. But they were happy to see that more than one in five students play sports. \"Exercise helps students sleep and study better,\" said Mr. Lo, the PE teacher.\n\nBecause of the survey, the school plans to keep the sports field open until 7:00 p.m. next year, so that more students can play after school.",
+      "vocab": [["survey", "調查"], ["result", "結果"], ["cram school", "補習班"], ["business", "生意；事業"], ["exercise", "運動"], ["PE (physical education)", "體育"], ["field", "運動場"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the reading mainly about?", "options": ["A survey about what students do after school.", "How to choose a good cram school.", "Why video games are bad for students.", "Mr. Lo's PE class."], "answer": 0, "explain": "文章介紹學校調查 200 位八年級生放學後做什麼、結果如何，以及學校因此打算做的改變。B、C 文章沒有談；D 只是其中一句。"},
+        {"type": "細節", "q": "According to Mr. Lo, what can exercise help students do?", "options": ["Eat more.", "Make more friends.", "Get better grades only in PE.", "Sleep and study better."], "answer": 3, "explain": "依據：\"Exercise helps students sleep and study better,\" said Mr. Lo."},
+        {"type": "計算", "q": "How many students said they play sports after school?", "options": ["44.", "22.", "36.", "76."], "answer": 0, "explain": "共 200 人，運動佔 22%：200 × 22% = 44 人。"},
+        {"type": "計算", "q": "How many more students chose cram school than video games or phones?", "options": ["20.", "56.", "36.", "40."], "answer": 3, "explain": "補習班 38%，電玩或手機 18%，差 20%。200 × 20% = 40 人。注意題目問人數，不是百分比，所以不是 20。"},
+        {"type": "推論", "q": "Why does the school want to keep the sports field open until 7:00 p.m.?", "options": ["Because cram schools close early.", "Because students asked for more homework.", "Because the teachers think exercise is good for students.", "Because the sports field is new."], "answer": 2, "explain": "老師們很高興看到很多學生運動，體育老師也說運動能幫助睡眠和讀書，所以學校想延長開放時間，讓更多學生能運動。其他選項文章都沒提到。"}
+      ],
+      "translation": "日出國中問了 200 位八年級學生一個問題：「平日放學後你通常做什麼？」每個人選一個答案。結果如下：\n\n• 去補習班：38%\n• 運動：22%\n• 打電動或用手機：18%\n• 在家寫功課：12%\n• 幫忙做家事或家裡的生意：6%\n• 其他：4%\n\n老師們對補習班排第一並不意外，但很高興看到超過五分之一的學生會去運動。「運動能幫助學生睡得更好、讀得更好。」體育老師羅老師說。\n\n因為這份調查，學校打算明年把運動場開放到晚上 7:00，讓更多學生放學後可以運動。"
+    },
+    {
+      "id": "r32",
+      "title": "One Word a Day",
+      "genre": "校園生活",
+      "passage": "When Yuki first came to our class in September, she did not speak much Chinese. Her family had just moved to Taiwan from Japan because of her father's job. On her first day, she sat alone at lunch and looked down at her food the whole time.\n\nOur teacher, Ms. Ho, had an idea. She asked each of us to teach Yuki one useful Chinese word every day. In return, Yuki taught the class one Japanese word. Soon, everyone knew how to say \"thank you\" and \"delicious\" in Japanese, and Yuki could ask for directions and order bubble tea in Chinese.\n\nThe word game made lunchtime much more fun. People started to sit with Yuki so they could practice. Now, three months later, she talks and laughs with everyone. Last week, she even won second place in the school's Chinese speech contest. When she went up on the stage, our whole class cheered the loudest.",
+      "vocab": [["in return", "作為回報"], ["useful", "有用的"], ["direction", "方向（ask for directions 問路）"], ["delicious", "美味的"], ["practice", "練習"], ["speech contest", "演講比賽"], ["cheer", "歡呼"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the reading mainly about?", "options": ["How to learn Japanese fast.", "Ms. Ho's favorite Chinese words.", "Why Yuki's father changed jobs.", "How a new student became part of the class."], "answer": 3, "explain": "文章從 Yuki 剛轉來時一個人吃午餐，寫到大家互教單字、和她一起吃飯，最後全班為她歡呼，主旨是新同學如何融入班級。"},
+        {"type": "細節", "q": "Why did Yuki's family move to Taiwan?", "options": ["Because of her father's job.", "Because Yuki wanted to learn Chinese.", "Because of a speech contest.", "Because Ms. Ho invited them."], "answer": 0, "explain": "依據：Her family had just moved to Taiwan from Japan because of her father's job."},
+        {"type": "推論", "q": "How did Yuki probably feel on her first day?", "options": ["Excited.", "Proud.", "Lonely.", "Angry."], "answer": 2, "explain": "她一個人坐著吃午餐，一直低頭看著食物，又不太會說中文，可以推知她覺得孤單。"},
+        {"type": "細節", "q": "What did Yuki teach the class?", "options": ["Chinese words.", "Japanese words.", "How to make bubble tea.", "How to give a speech."], "answer": 1, "explain": "依據：In return, Yuki taught the class one Japanese word. 中文單字是同學教 Yuki 的。"},
+        {"type": "推論", "q": "Yuki came in September, and it is “three months later” now. In which month is the writer telling this story?", "options": ["June.", "September.", "October.", "December."], "answer": 3, "explain": "九月再過三個月：十月、十一月、十二月，所以現在是十二月。"}
+      ],
+      "translation": "由紀九月剛來我們班的時候，不太會說中文。因為爸爸工作的關係，她們家剛從日本搬到台灣。第一天，她一個人坐著吃午餐，從頭到尾都低頭看著食物。\n\n我們的何老師想了一個辦法：她請我們每個人每天教由紀一個實用的中文詞，由紀則教全班一個日文詞作為回報。很快地，大家都會用日文說「謝謝」和「好吃」，由紀也會用中文問路、點珍珠奶茶了。\n\n這個單字遊戲讓午餐時間變得有趣多了。大家開始和由紀坐在一起，好練習說話。現在，三個月過去了，她和每個人有說有笑。上星期，她甚至在學校的中文演講比賽得到第二名。她上台的時候，我們班歡呼得最大聲。"
+    },
+    {
+      "id": "r33",
+      "title": "Star Cinema Ticket Prices",
+      "genre": "海報／計算",
+      "passage": "Star Cinema — Ticket Prices\n\nWelcome to Star Cinema! We have six movie halls and the biggest screen in the city.\n\n• Adults: NT$300\n• Students (with a student card): NT$250\n• Children under 12: NT$200\n• People over 65: NT$150\n\nSpecial days:\n• Tuesday is Movie Day: every ticket is NT$180.\n• On Saturdays and Sundays, every ticket is NT$50 off before 12:00 p.m.\n\nSnacks:\n• Popcorn: Small NT$80 / Large NT$120\n• Cola: NT$50\n\nPlease note:\n• Children under 6 cannot watch movies that start after 9:00 p.m.\n• Please turn off your phone during the movie.\n• Food from outside is not allowed.",
+      "vocab": [["cinema", "電影院"], ["adult", "成人"], ["ticket", "票"], ["popcorn", "爆米花"], ["snack", "點心"], ["allow", "允許"], ["turn off", "關掉"]],
+      "questions": [
+        {"type": "主旨", "q": "What is this notice about?", "options": ["Ticket prices and rules at a movie theater.", "How to make popcorn at home.", "A new movie that starts on Tuesday.", "A job at the cinema."], "answer": 0, "explain": "標題是 Ticket Prices，內容有票價、優惠、點心價格和注意事項，是電影院的票價與規定。"},
+        {"type": "計算", "q": "At 10:30 a.m. on Saturday, a father and his 10-year-old son buy tickets. How much do they pay?", "options": ["NT$500.", "NT$450.", "NT$360.", "NT$400."], "answer": 3, "explain": "週六中午前每張減 50 元。爸爸 300 − 50 = 250，10 歲兒子是未滿 12 歲兒童 200 − 50 = 150，共 250 + 150 = 400 元。"},
+        {"type": "計算", "q": "On a Tuesday, three students go to a movie together and buy one large popcorn to share. How much do they pay in all?", "options": ["NT$870.", "NT$660.", "NT$750.", "NT$540."], "answer": 1, "explain": "星期二每張票 180 元：180 × 3 = 540，再加大份爆米花 120，共 660 元。D 只算了票價。"},
+        {"type": "細節", "q": "On a Friday evening, who pays the least for a ticket?", "options": ["People over 65.", "Children under 12.", "Students.", "Adults."], "answer": 0, "explain": "星期五沒有特別優惠，照一般票價：65 歲以上 150 元最便宜。"},
+        {"type": "推論", "q": "A mother wants to take her 5-year-old daughter to a movie that starts at 9:30 p.m. What will happen?", "options": ["They will get the Movie Day price.", "The daughter can watch for free.", "The daughter cannot watch that movie.", "They will get NT$50 off."], "answer": 2, "explain": "規定：Children under 6 cannot watch movies that start after 9:00 p.m. 5 歲未滿 6 歲，9:30 的電影不能看。"}
+      ],
+      "translation": "星星影城——票價\n\n歡迎來到星星影城！我們有六個影廳，還有全市最大的銀幕。\n\n• 成人：300 元\n• 學生（持學生證）：250 元\n• 未滿 12 歲兒童：200 元\n• 65 歲以上：150 元\n\n優惠日：\n• 星期二是電影日：每張票 180 元。\n• 星期六、日中午 12:00 前，每張票減 50 元。\n\n點心：\n• 爆米花：小份 80 元／大份 120 元\n• 可樂：50 元\n\n注意事項：\n• 未滿 6 歲兒童不能觀看晚上 9:00 以後開演的電影。\n• 電影播放時請關機。\n• 禁止攜帶外食。"
+    },
+    {
+      "id": "r34",
+      "title": "Sunny Island Ferry",
+      "genre": "時刻表／圖表",
+      "passage": "Sunny Island Ferry — Winter Timetable (December to February)\n\nFrom Harbor Town to Sunny Island:\n• 7:30 a.m.\n• 10:00 a.m.\n• 1:30 p.m.\n• 4:00 p.m.\n\nFrom Sunny Island to Harbor Town:\n• 9:00 a.m.\n• 11:30 a.m.\n• 3:00 p.m.\n• 5:30 p.m.\n\nThe trip takes 50 minutes each way.\n\nOne-way tickets: NT$450 for adults, NT$230 for children (6–12). Children under 6 ride free.\n\nPlease note:\n• There are no ferries when there is a strong wind warning.\n• Please arrive at the harbor 20 minutes before your ferry leaves.\n• Bikes can go on the ferry for NT$100 each way.",
+      "vocab": [["ferry", "渡輪"], ["timetable", "時刻表"], ["harbor", "港口"], ["island", "島"], ["one-way", "單程的"], ["warning", "警報；警告"], ["arrive", "抵達"]],
+      "questions": [
+        {"type": "主旨", "q": "What does this timetable tell people?", "options": ["How to swim to the island.", "Hotel prices on Sunny Island.", "The weather on the island.", "When the ferries leave and how much tickets cost."], "answer": 3, "explain": "內容是渡輪的開船時間、單程票價和注意事項。沒有游泳、旅館價格或天氣預報。"},
+        {"type": "計算", "q": "If you take the 10:00 a.m. ferry from Harbor Town, when will you arrive on Sunny Island?", "options": ["10:50 a.m.", "11:00 a.m.", "10:30 a.m.", "11:30 a.m."], "answer": 0, "explain": "單程 50 分鐘：10:00 + 50 分鐘 = 10:50。11:30 是從島上回去的船班時間。"},
+        {"type": "計算", "q": "Two adults, an 8-year-old, and a 4-year-old buy one-way tickets. How much do they pay?", "options": ["NT$1,360.", "NT$1,590.", "NT$680.", "NT$1,130."], "answer": 3, "explain": "成人 450 × 2 = 900；8 歲兒童 230；4 歲未滿 6 歲免費。900 + 230 + 0 = 1,130 元。"},
+        {"type": "推論", "q": "Amy wants to stay on the island for at least four hours and come back the same day. What is the latest ferry she can take to the island?", "options": ["7:30 a.m.", "10:00 a.m.", "1:30 p.m.", "4:00 p.m."], "answer": 1, "explain": "最後一班回程是 5:30 p.m.。搭 10:00 的船 10:50 到，可以待到 5:30，超過四小時；搭 1:30 的船 2:20 才到，到 5:30 只有 3 小時 10 分，不夠四小時。所以最晚搭 10:00。"},
+        {"type": "細節", "q": "What should people do before their ferry leaves?", "options": ["Buy food on the island.", "Call the hotel.", "Arrive at the harbor 20 minutes early.", "Buy a ticket for their bike."], "answer": 2, "explain": "依據：Please arrive at the harbor 20 minutes before your ferry leaves. 腳踏車票只有帶車的人才需要，不是每個人都要做。"}
+      ],
+      "translation": "陽光島渡輪——冬季時刻表（12 月至 2 月）\n\n港鎮開往陽光島：\n• 上午 7:30\n• 上午 10:00\n• 下午 1:30\n• 下午 4:00\n\n陽光島開往港鎮：\n• 上午 9:00\n• 上午 11:30\n• 下午 3:00\n• 下午 5:30\n\n單程航行 50 分鐘。\n\n單程票：成人 450 元，兒童（6–12 歲）230 元，未滿 6 歲免費。\n\n注意事項：\n• 發布強風警報時停航。\n• 請在開船前 20 分鐘到達港口。\n• 腳踏車可上船，單程 100 元。"
+    },
+    {
+      "id": "r35",
+      "title": "Why Do We Get Goosebumps?",
+      "genre": "科學知識",
+      "passage": "Have you ever felt cold or scared and seen tiny bumps appear on your arms? These are called goosebumps, because your skin looks like the skin of a goose without its feathers.\n\nGoosebumps happen because of very small muscles in your skin. There is one tiny muscle at the bottom of each hair. When you feel cold, or when you have a strong feeling like fear, these muscles get tight and pull the hairs up. The skin around each hair is pushed up into a little bump.\n\nFor humans today, goosebumps are not very useful. But they are important for animals with thick hair. When a cat's hair stands up, the air between the hairs keeps it warmer. Standing hair also makes an animal look bigger, so its enemies may stay away. Next time you see a scared cat with its hair standing up, you'll know it is getting \"goosebumps,\" too!\n\nSome people even get goosebumps when they hear beautiful music.",
+      "vocab": [["bump", "腫塊；小突起"], ["goose", "鵝"], ["feather", "羽毛"], ["muscle", "肌肉"], ["tight", "緊的"], ["fear", "恐懼"], ["enemy", "敵人"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the reading mainly about?", "options": ["How geese stay warm in winter.", "What goosebumps are and why they happen.", "How to stop feeling scared.", "Why cats are afraid of music."], "answer": 1, "explain": "文章說明雞皮疙瘩（goosebumps）名稱的由來、形成的原因，以及它對動物的用處。"},
+        {"type": "細節", "q": "What pulls the hairs up when we get goosebumps?", "options": ["Tiny muscles in the skin.", "Cold air.", "Feathers.", "Our blood."], "answer": 0, "explain": "依據：There is one tiny muscle at the bottom of each hair... these muscles get tight and pull the hairs up. 冷只是原因之一，真正把毛拉起來的是小肌肉。"},
+        {"type": "推論", "q": "Why are goosebumps “not very useful” for humans today?", "options": ["Humans never feel cold.", "Goosebumps hurt our skin.", "Humans have feathers.", "Humans don't have thick hair to keep warm air in."], "answer": 3, "explain": "文章說豎起的毛能留住空氣保暖、讓動物看起來更大，這要靠濃密的毛。人身上的毛很少，豎起來也沒有這些效果。"},
+        {"type": "細節", "q": "How does standing hair help an animal with its enemies?", "options": ["It makes the animal run faster.", "It helps the animal hide.", "It makes the animal look bigger.", "It makes the animal smell bad."], "answer": 2, "explain": "依據：Standing hair also makes an animal look bigger, so its enemies may stay away."},
+        {"type": "字義", "q": "What does “enemies” mean in the third paragraph?", "options": ["Animals that may attack it.", "Its friends.", "Its babies.", "Its food."], "answer": 0, "explain": "動物看起來變大，enemies 就可能遠離，可見 enemies 是會攻擊牠、讓牠害怕的動物，也就是「敵人」。"}
+      ],
+      "translation": "你有沒有在覺得冷或害怕時，看到手臂上冒出小小的突起？這叫做「雞皮疙瘩」，英文叫 goosebumps（鵝皮疙瘩），因為皮膚看起來就像拔了毛的鵝皮。\n\n雞皮疙瘩是皮膚裡非常小的肌肉造成的。每根毛的底部都有一條小肌肉。當你覺得冷，或有像恐懼這樣強烈的情緒時，這些肌肉會收緊，把毛拉起來，每根毛周圍的皮膚就被推成一個小突起。\n\n對現在的人類來說，雞皮疙瘩不太有用。但對毛很厚的動物來說，它很重要。貓的毛豎起來時，毛之間的空氣能讓牠更保暖。豎起的毛也讓動物看起來更大，敵人可能就不敢靠近。下次你看到一隻受驚的貓毛都豎起來，就知道牠也在「起雞皮疙瘩」！\n\n有些人甚至在聽到美妙的音樂時也會起雞皮疙瘩。"
+    },
+    {
+      "id": "r36",
+      "title": "A Letter from Winnipeg",
+      "genre": "書信",
+      "passage": "Hi Wen,\n\nThanks for your email and the photos of the night market! The food looks amazing. I really want to try stinky tofu one day, even though my brother says it smells terrible.\n\nHere in Winnipeg, winter has really started. This morning it was −25°C! On days this cold, my eyelashes freeze while I walk to school. But I love winter, too. On weekends, my friends and I skate on the frozen river. There's a long path on the ice, and people skate, walk, and even ride bikes on it.\n\nMy family is planning a trip to Taiwan next July. My mom says we can stay for two weeks. Could you tell me some good places to visit in summer? Also, is it true that it rains almost every afternoon then? I want to know what to pack.\n\nWrite back soon!\n\nYour friend,\nEmma",
+      "vocab": [["night market", "夜市"], ["amazing", "很棒的；驚人的"], ["stinky tofu", "臭豆腐"], ["eyelash", "睫毛"], ["skate", "溜冰"], ["frozen", "結冰的"], ["pack", "打包行李"]],
+      "questions": [
+        {"type": "主旨", "q": "Why did Emma write this letter?", "options": ["To say sorry to Wen.", "To send Wen photos of a night market.", "To tell Wen about her winter and ask about visiting Taiwan.", "To invite Wen to come to Canada."], "answer": 2, "explain": "信的中段描述溫尼伯的冬天，後段說明明年七月要去台灣、請 Wen 推薦地點。夜市照片是 Wen 寄給她的，不是她寄的；她也沒有邀請 Wen 去加拿大。"},
+        {"type": "細節", "q": "What do Emma and her friends do on weekends?", "options": ["Ride bikes to school.", "Go to the night market.", "Cook stinky tofu.", "Skate on the frozen river."], "answer": 3, "explain": "依據：On weekends, my friends and I skate on the frozen river."},
+        {"type": "推論", "q": "What does Emma think about stinky tofu?", "options": ["She wants to try it, even though she has heard it smells bad.", "She has eaten it many times.", "She hates it.", "She thinks it smells great."], "answer": 0, "explain": "依據：I really want to try stinky tofu one day, even though my brother says it smells terrible. 她還沒吃過，但很想試試。"},
+        {"type": "計算", "q": "If the temperature goes up from −25°C to −10°C, how many degrees warmer does it get?", "options": ["35 degrees.", "15 degrees.", "25 degrees.", "10 degrees."], "answer": 1, "explain": "從 −25 到 −10：−10 − (−25) = 15，暖了 15 度。35 是把兩個數字直接相加的錯誤算法。"},
+        {"type": "推論", "q": "Why does Emma ask if it rains almost every afternoon in July?", "options": ["She loves rainy days.", "She wants to go skating.", "She is afraid of the night market.", "She wants to know what to pack for her trip."], "answer": 3, "explain": "她接著說 I want to know what to pack. 想知道天氣，才能決定要帶什麼（例如雨具）。"}
+      ],
+      "translation": "嗨，雯：\n\n謝謝你的信和夜市的照片！那些食物看起來好棒。我真的很想找一天吃吃看臭豆腐，雖然我哥說它聞起來很可怕。\n\n溫尼伯這裡已經真正進入冬天了，今天早上是零下 25 度！這麼冷的日子，我走路上學時睫毛都會結冰。不過我也很喜歡冬天。週末我和朋友會去結冰的河上溜冰。冰上有一條很長的步道，大家在上面溜冰、散步，甚至騎腳踏車。\n\n我們家計畫明年七月去台灣，媽媽說可以待兩個星期。你可以告訴我夏天有哪些好玩的地方嗎？還有，聽說那時候幾乎每天下午都會下雨，是真的嗎？我想知道要帶些什麼。\n\n快點回信喔！\n\n你的朋友\n艾瑪"
+    },
+    {
+      "id": "r37",
+      "title": "My First Dinner",
+      "genre": "日記",
+      "passage": "Wednesday, November 25\n\nMom had to work late tonight, so I told Dad I would cook dinner. I wanted to make fried rice and tomato egg soup. I'd watched Grandma make them many times. How hard could it be?\n\nVery hard, it turned out! First, I used rice that I had just cooked, so the fried rice came out wet and sticky. Then I put in too much salt, and Dad drank three glasses of water. While I was cutting the green onions, the soup boiled over and made a mess all over the stove.\n\nBut Dad didn't complain. He ate everything and said, \"The eggs are perfect.\" After dinner, we cleaned the kitchen together, and he showed me how to cut onions faster.\n\nI called Grandma before bed. She laughed and said her first fried rice was even worse. She promised to teach me this Sunday. Next time, I'll use cold rice from the day before, just like she said.",
+      "vocab": [["fried rice", "炒飯"], ["sticky", "黏的"], ["salt", "鹽"], ["green onion", "蔥"], ["boil over", "（煮）滾到溢出來"], ["stove", "爐子"], ["complain", "抱怨"], ["promise", "答應"]],
+      "questions": [
+        {"type": "主旨", "q": "What is this diary mainly about?", "options": ["The writer's first try at cooking dinner.", "Grandma's favorite recipes.", "How to clean a stove.", "Why Mom works late."], "answer": 0, "explain": "日記寫作者第一次煮晚餐，出了很多狀況，爸爸和奶奶都很支持他。B、C、D 都只是小細節或沒提到。"},
+        {"type": "細節", "q": "Why did Dad drink three glasses of water?", "options": ["The soup was too hot.", "He was sick.", "The rice was too sticky.", "The food had too much salt."], "answer": 3, "explain": "依據：Then I put in too much salt, and Dad drank three glasses of water. 太鹹了才一直喝水。"},
+        {"type": "推論", "q": "What kind of father is Dad?", "options": ["Strict.", "Kind and patient.", "Lazy.", "Angry."], "answer": 1, "explain": "晚餐煮得不好，爸爸沒有抱怨，全部吃完還稱讚蛋煮得很好，又陪他清廚房、教他切菜，可見他很溫和有耐心。"},
+        {"type": "細節", "q": "What will the writer do differently next time?", "options": ["Add more salt.", "Cook only soup.", "Use cold rice from the day before.", "Ask Dad to cook."], "answer": 2, "explain": "依據：Next time, I'll use cold rice from the day before, just like she said."},
+        {"type": "計算", "q": "The diary was written on Wednesday, November 25. What is the date of “this Sunday,” when Grandma will teach the writer?", "options": ["November 29.", "November 28.", "November 30.", "December 1."], "answer": 0, "explain": "星期三 25 日 → 星期四 26 → 星期五 27 → 星期六 28 → 星期日 29 日。"}
+      ],
+      "translation": "11 月 25 日 星期三\n\n今晚媽媽要加班，所以我跟爸爸說我來煮晚餐。我想做炒飯和番茄蛋花湯。我看奶奶做過很多次了，能有多難？\n\n結果非常難！首先，我用剛煮好的飯，炒飯變得又濕又黏。接著我鹽放太多，爸爸喝了三杯水。我在切蔥的時候，湯滾到溢出來，把爐子弄得一團亂。\n\n可是爸爸沒有抱怨。他全部吃完，還說：「蛋煮得剛剛好。」晚餐後，我們一起清理廚房，他教我怎麼切蔥切得更快。\n\n睡前我打電話給奶奶。她笑著說她第一次做的炒飯更糟。她答應這個星期天要教我。下次我會照她說的，用前一天的冷飯。"
+    },
+    {
+      "id": "r38",
+      "title": "Choosing a Class Trip",
+      "genre": "對話",
+      "passage": "Ms. Lee: OK, class, we need to choose a place for our class trip on December 30. We can go to the zoo or the science park.\nRyan: The zoo! The new panda house just opened.\nElla: But it's winter. Lots of animals stay inside when it's cold.\nMs. Lee: That's a good point. The science park has many indoor activities.\nRyan: How much does each place cost?\nMs. Lee: The zoo is NT$60 per student, and the science park is NT$100. The bus is NT$150 per student for both.\nElla: The science park has a robot show at 10:30. We can see it if we leave school at 9:00.\nRyan: OK, but can we eat at the food court there? I don't want to bring a lunch box.\nMs. Lee: Sure. Now let's vote. Hands up for the science park... 21. And the zoo? ... 9. The science park wins!",
+      "vocab": [["class trip", "校外教學；班級旅行"], ["science park", "科學園區（這裡指科學樂園）"], ["indoor", "室內的"], ["activity", "活動"], ["robot", "機器人"], ["food court", "美食街"], ["vote", "投票"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the class mainly talking about?", "options": ["How to feed pandas.", "Where to go for their class trip.", "How robots are made.", "What to put in a lunch box."], "answer": 1, "explain": "李老師一開始就說要選校外教學的地點，大家討論動物園和科學園區，最後投票決定。"},
+        {"type": "計算", "q": "How much will each student pay for the bus and the science park?", "options": ["NT$100.", "NT$210.", "NT$150.", "NT$250."], "answer": 3, "explain": "科學園區每人 100 元，遊覽車每人 150 元：100 + 150 = 250 元。210 是動物園加車資（60 + 150）。"},
+        {"type": "推論", "q": "Why does Ella seem to prefer the science park?", "options": ["It has indoor activities, so it is better in cold weather.", "It is cheaper than the zoo.", "She is afraid of pandas.", "It is closer to the school."], "answer": 0, "explain": "Ella 說冬天很多動物會待在室內，老師接著說科學園區有很多室內活動。科學園區其實比動物園貴；其他選項沒有提到。"},
+        {"type": "計算", "q": "How many students voted?", "options": ["21.", "9.", "30.", "12."], "answer": 2, "explain": "科學園區 21 票，動物園 9 票：21 + 9 = 30 人。"},
+        {"type": "細節", "q": "What time does the robot show start?", "options": ["9:00.", "9:30.", "12:00.", "10:30."], "answer": 3, "explain": "依據：The science park has a robot show at 10:30. 9:00 是從學校出發的時間。"}
+      ],
+      "translation": "李老師：好，各位同學，我們要選 12 月 30 日校外教學的地點。可以去動物園或科學園區。\n萊恩：動物園！新的貓熊館剛開幕。\n艾拉：可是現在是冬天，天冷的時候很多動物都待在室內。\n李老師：說得好。科學園區有很多室內活動。\n萊恩：每個地方要多少錢？\n李老師：動物園每位學生 60 元，科學園區 100 元。兩個地方的遊覽車都是每人 150 元。\n艾拉：科學園區 10:30 有機器人秀。如果我們 9:00 從學校出發，就看得到。\n萊恩：好，那我們可以在那裡的美食街吃午餐嗎？我不想帶便當。\n李老師：可以。現在來投票。要去科學園區的舉手……21 位。動物園呢？……9 位。科學園區勝出！"
+    },
+    {
+      "id": "r39",
+      "title": "The Cookie Thief",
+      "genre": "故事",
+      "passage": "Every evening, Grandpa put a plate of cookies on the kitchen table for the next morning. And every morning, one cookie was missing.\n\nLily decided to find the thief. First, she asked her brother, Sam. \"Not me,\" he said. \"I don't even like those cookies.\" Then she thought about the dog, Lucky. But the cookies had chocolate in them, and Grandpa always kept Lucky out of the kitchen because chocolate is bad for dogs.\n\nOne night, Lily hid behind the sofa with a flashlight. At 2 a.m., she heard slow footsteps. Someone opened the kitchen door, walked to the table, and took a cookie. Lily turned on her flashlight.\n\nIt was Grandpa! He looked as surprised as she was. \"I wake up hungry at night,\" he said, a little embarrassed. \"Your grandma says I can only have one cookie a day. So I eat mine before the day really starts.\"\n\nLily laughed. \"Don't worry, Grandpa,\" she said. \"Your secret is safe with me.\"",
+      "vocab": [["missing", "不見的"], ["thief", "小偷"], ["flashlight", "手電筒"], ["footstep", "腳步聲"], ["embarrassed", "尷尬的；不好意思的"], ["secret", "秘密"], ["hide", "躲藏（過去式 hid）"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the story mainly about?", "options": ["How to bake chocolate cookies.", "Why dogs cannot eat chocolate.", "A girl who finds out who takes a cookie every night.", "Grandma's rules for the family."], "answer": 2, "explain": "故事寫 Lily 調查每天少一塊餅乾的原因，最後發現是爺爺。B、D 只是故事裡的小細節。"},
+        {"type": "細節", "q": "Why did Lily think Lucky was not the thief?", "options": ["Lucky was always kept out of the kitchen.", "Lucky slept in Sam's room.", "Lucky didn't like cookies.", "Lucky was at the animal doctor's."], "answer": 0, "explain": "依據：Grandpa always kept Lucky out of the kitchen because chocolate is bad for dogs. 不喜歡餅乾的是 Sam，不是狗。"},
+        {"type": "推論", "q": "Why did Grandpa eat the cookie in the middle of the night?", "options": ["He forgot that he had already eaten one.", "He wanted to play a trick on Lily.", "He didn't like eating breakfast.", "He was hungry, and he thought eating it at night still followed Grandma's rule."], "answer": 3, "explain": "爺爺說他半夜會餓，而奶奶規定一天只能吃一塊，所以他「在一天真正開始之前」吃掉，覺得這樣還是只吃一塊，沒有違規。"},
+        {"type": "字義", "q": "What does “embarrassed” mean in the fourth paragraph?", "options": ["Very angry.", "A little shy because others saw what you did.", "Very tired.", "Happy and proud."], "answer": 1, "explain": "爺爺偷吃餅乾被孫女抓到，說話時有點 embarrassed，意思是「不好意思、尷尬」。"},
+        {"type": "推論", "q": "What will Lily probably do next?", "options": ["Keep Grandpa's secret.", "Tell Grandma right away.", "Hide all the cookies.", "Give Lucky a cookie."], "answer": 0, "explain": "依據：Your secret is safe with me. 她說秘密在她這裡很安全，表示她不會說出去。"}
+      ],
+      "translation": "每天傍晚，爺爺都會在廚房桌上放一盤餅乾，留到隔天早上吃。而每天早上，都會少一塊餅乾。\n\n莉莉決定找出小偷。她先問弟弟山姆。「不是我，」他說，「我根本不喜歡那種餅乾。」接著她想到狗狗幸運。可是餅乾裡有巧克力，而巧克力對狗不好，所以爺爺總是不讓幸運進廚房。\n\n有一天晚上，莉莉拿著手電筒躲在沙發後面。凌晨兩點，她聽到緩慢的腳步聲。有人打開廚房門，走到桌邊，拿了一塊餅乾。莉莉打開手電筒。\n\n是爺爺！他看起來跟她一樣驚訝。「我半夜會餓醒，」他有點不好意思地說，「你奶奶說我一天只能吃一塊餅乾，所以我在一天真正開始之前就把我那塊吃掉。」\n\n莉莉笑了。「別擔心，爺爺，」她說，「你的秘密我會保守的。」"
+    },
+    {
+      "id": "r40",
+      "title": "The Longest Night",
+      "genre": "台灣文化",
+      "passage": "In the northern half of the world, the winter solstice comes around December 21 or 22. It is the day with the shortest daytime and the longest night of the year. After that day, the days slowly get longer again.\n\nIn Taiwan, many families eat tangyuan on this day. Tangyuan are small, round balls made from sticky rice flour. Some are plain, and some are filled with black sesame or peanut. They are usually served in sweet soup, but in some places people eat them in a salty soup with meat and vegetables. Because they are round, they stand for family members coming together.\n\nThere is also an old saying: after you eat tangyuan on the winter solstice, you become one year older. So some children joke that they don't want to eat any!\n\nPeople in other places celebrate this day in different ways. In northern China, many families eat dumplings instead. At Stonehenge in England, crowds gather to watch the sun rise.",
+      "vocab": [["winter solstice", "冬至"], ["daytime", "白天"], ["flour", "麵粉；粉"], ["sesame", "芝麻"], ["salty", "鹹的"], ["stand for", "代表"], ["saying", "俗話；諺語"], ["crowd", "人群"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the reading mainly about?", "options": ["How to make dumplings.", "The history of Stonehenge.", "Why children don't like tangyuan.", "The winter solstice and how people celebrate it."], "answer": 3, "explain": "文章先說明冬至是什麼，再介紹台灣吃湯圓的習俗，最後提到其他地方的慶祝方式。A、B、C 都只是小部分。"},
+        {"type": "細節", "q": "What is special about the winter solstice?", "options": ["It has the longest daytime of the year.", "It has the shortest daytime and the longest night of the year.", "It is always the coldest day of the year.", "It is the first day of the new year."], "answer": 1, "explain": "依據：It is the day with the shortest daytime and the longest night of the year."},
+        {"type": "細節", "q": "What are tangyuan made from?", "options": ["Sticky rice flour.", "Wheat flour.", "Only peanuts.", "Eggs."], "answer": 0, "explain": "依據：Tangyuan are small, round balls made from sticky rice flour. 花生和芝麻是包在裡面的餡。"},
+        {"type": "推論", "q": "Why do some children joke that they don't want to eat tangyuan?", "options": ["Tangyuan taste bad.", "Tangyuan are too hot.", "They don't want to get one year older.", "They only like dumplings."], "answer": 2, "explain": "前一句的俗話說冬至吃了湯圓就長一歲，所以孩子開玩笑說不想吃，就不會變老。"},
+        {"type": "字義", "q": "What does “crowds” mean in the last paragraph?", "options": ["Small animals.", "Cold winds.", "Bright lights.", "Large groups of people."], "answer": 3, "explain": "crowds gather to watch the sun rise：聚集起來看日出的是「人群」。"}
+      ],
+      "translation": "在北半球，冬至大約在 12 月 21 日或 22 日。這一天是一年中白天最短、夜晚最長的日子。過了這一天，白天會慢慢變長。\n\n在台灣，很多家庭會在這天吃湯圓。湯圓是用糯米粉做成的小圓球，有的沒有包餡，有的包黑芝麻或花生。湯圓通常放在甜湯裡，但有些地方會煮成加了肉和蔬菜的鹹湯圓。因為湯圓是圓的，象徵家人團圓。\n\n還有一句老話說：冬至吃了湯圓，就長了一歲。所以有些孩子開玩笑說他們不想吃！\n\n其他地方的人用不同的方式過這一天。在中國北方，很多家庭改吃水餃。在英國的巨石陣，成群的人聚集在一起看日出。"
+    },
+    {
+      "id": "r41",
+      "title": "Too Bright at Night",
+      "genre": "環境",
+      "passage": "Every spring and fall, billions of birds fly long distances between their summer and winter homes. Many of them travel at night and use the moon and stars to find their way.\n\nBut bright city lights can confuse them. Birds may fly around and around tall buildings that are lit up until they are too tired to go on. Some crash into windows. In the United States alone, scientists think that up to one billion birds die each year after hitting buildings.\n\nLight at night causes problems for other animals, too. Baby sea turtles come out of their eggs on the beach at night. They are supposed to move toward the sea, which shines under the moon. But lights from hotels and roads can lead them the wrong way.\n\nThe good news is that this problem is easy to fix. Some cities now ask tall buildings to turn off unneeded lights at night during the months when birds travel. Families can help, too, by closing their curtains and turning off outdoor lights they don't need.",
+      "vocab": [["billion", "十億"], ["distance", "距離"], ["confuse", "使困惑"], ["crash into", "撞上"], ["sea turtle", "海龜"], ["be supposed to", "應該"], ["unneeded", "不需要的"], ["curtain", "窗簾"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the reading mainly about?", "options": ["How birds build their nests.", "Why sea turtles like hotels.", "How light at night causes problems for animals.", "How to save electricity at home."], "answer": 2, "explain": "文章說明夜間燈光會讓候鳥迷路撞樓、讓小海龜走錯方向，最後提出解決方法。A、B、D 都不是重點。"},
+        {"type": "細節", "q": "How do many birds find their way at night?", "options": ["They use the moon and stars.", "They follow the roads.", "They follow sea turtles.", "They listen to the sea."], "answer": 0, "explain": "依據：Many of them travel at night and use the moon and stars to find their way."},
+        {"type": "細節", "q": "Why do some baby sea turtles go the wrong way?", "options": ["They are afraid of the water.", "Lights from hotels and roads lead them the wrong way.", "They cannot see at night.", "The moon is too bright."], "answer": 1, "explain": "依據：But lights from hotels and roads can lead them the wrong way. 小海龜本來應該朝月光下發亮的海走，所以月光不是問題。"},
+        {"type": "推論", "q": "Why does the writer say “this problem is easy to fix”?", "options": ["Birds can learn new ways quickly.", "Cities can build buildings with fewer windows.", "People can carry sea turtles to the sea.", "People only need to turn off lights they don't need."], "answer": 3, "explain": "最後一段的方法只是關掉不需要的燈、拉上窗簾，不用花大錢或改建大樓，所以作者說很容易解決。"},
+        {"type": "字義", "q": "What does “confuse” mean in the second paragraph?", "options": ["Make someone happy.", "Make someone move faster.", "Make someone not know what to do or where to go.", "Make someone hungry."], "answer": 2, "explain": "下一句說鳥會繞著亮燈的大樓一直飛，飛到累了為止，表示牠們搞不清楚方向，所以 confuse 是「使困惑」。"}
+      ],
+      "translation": "每年春天和秋天，有數十億隻鳥在夏天和冬天的家之間長途飛行。牠們很多在夜間飛行，靠月亮和星星找路。\n\n但城市明亮的燈光會讓牠們困惑。鳥可能繞著燈火通明的高樓一圈又一圈地飛，直到累得飛不動；有些則撞上窗戶。光是在美國，科學家估計每年就有多達十億隻鳥撞上建築物而死。\n\n夜間的燈光也會對其他動物造成問題。小海龜在夜裡從沙灘上的蛋裡孵出來，牠們應該朝著月光下閃閃發亮的海洋前進，但飯店和道路的燈光可能讓牠們走錯方向。\n\n好消息是，這個問題很容易解決。有些城市現在會在候鳥遷徙的月份，請高樓在夜間關掉不需要的燈。一般家庭也能幫忙：拉上窗簾，關掉不需要的戶外燈。"
+    },
+    {
+      "id": "r42",
+      "title": "Are We Sleeping Enough?",
+      "genre": "調查／圖表",
+      "passage": "Ms. Chang's class did a sleep survey. For one week, all 30 students wrote down what time they went to bed and got up on school days. Here is how many hours they slept on average:\n\n• Less than 6 hours: 4 students\n• 6 to 7 hours: 12 students\n• 7 to 8 hours: 9 students\n• 8 to 9 hours: 4 students\n• More than 9 hours: 1 student\n\nDoctors say teenagers need 8 to 10 hours of sleep a night. The class was surprised that only five students got enough sleep. Most students said they stayed up late because of homework, phones, or online games.\n\nAfter the survey, the class started a \"sleep challenge.\" For two weeks, everyone will put their phones outside their bedrooms at 10:30 p.m. Then they will do the survey again to see if anything changes.",
+      "vocab": [["survey", "調查"], ["on average", "平均"], ["teenager", "青少年"], ["enough", "足夠的"], ["stay up", "熬夜；晚睡"], ["challenge", "挑戰"], ["bedroom", "臥室"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the reading mainly about?", "options": ["Why phones are bad for teenagers.", "A class sleep survey and what the class plans to do next.", "How doctors study sleep.", "What time Ms. Chang goes to bed."], "answer": 1, "explain": "文章介紹張老師班上的睡眠調查結果，以及之後的「睡眠挑戰」計畫。手機只是晚睡的原因之一，不是主旨。"},
+        {"type": "圖表", "q": "How many students sleep 6 to 7 hours a night?", "options": ["4.", "9.", "12.", "1."], "answer": 2, "explain": "依據：6 to 7 hours: 12 students."},
+        {"type": "計算", "q": "How many students sleep less than 7 hours a night?", "options": ["16.", "12.", "25.", "4."], "answer": 0, "explain": "少於 7 小時包含「少於 6 小時」4 人和「6 到 7 小時」12 人：4 + 12 = 16 人。"},
+        {"type": "細節", "q": "What will the students do during the sleep challenge?", "options": ["Go to bed at 8:00 p.m.", "Stop doing homework.", "Put their phones outside their bedrooms at 10:30 p.m.", "Sleep at school."], "answer": 2, "explain": "依據：everyone will put their phones outside their bedrooms at 10:30 p.m."},
+        {"type": "推論", "q": "Why will the class do the survey again?", "options": ["To find out who the new students are.", "Because the first survey was lost.", "Because the doctors asked them to.", "To see if the challenge helps them sleep more."], "answer": 3, "explain": "依據：Then they will do the survey again to see if anything changes. 他們想知道挑戰之後睡眠時間有沒有變長。"}
+      ],
+      "translation": "張老師的班上做了一份睡眠調查。連續一週，全班 30 位同學記下上學日幾點睡覺、幾點起床。以下是他們平均每晚的睡眠時數：\n\n• 少於 6 小時：4 人\n• 6 到 7 小時：12 人\n• 7 到 8 小時：9 人\n• 8 到 9 小時：4 人\n• 超過 9 小時：1 人\n\n醫生說青少年每晚需要睡 8 到 10 小時。全班很驚訝只有五個人睡得夠。大部分同學說他們晚睡是因為功課、手機或線上遊戲。\n\n調查之後，班上開始了「睡眠挑戰」：接下來兩週，每個人晚上 10:30 都要把手機放到臥室外面。之後他們會再做一次調查，看看有沒有改變。"
+    },
+    {
+      "id": "r43",
+      "title": "Free Clothes Friday",
+      "genre": "校園生活",
+      "passage": "At Hillside Junior High, students must wear their school uniforms every day. This year, the student council asked the principal for a change: could students wear their own clothes one day a week?\n\nNot everyone agreed. Some students said uniforms save time in the morning because they don't need to think about what to wear. Some parents worried that their kids would want to buy more expensive clothes. But many students said that wearing their own clothes would help them show who they are.\n\nIn the end, the principal decided to try \"Free Clothes Friday\" for one month. There were a few rules: no slippers, no clothes with bad words on them, and students still had to wear their school jackets to the morning meeting.\n\nAfter the month, the student council asked everyone to fill out a short survey. 85% of the students and 60% of the teachers wanted to keep Free Clothes Friday. So now, it happens every week.",
+      "vocab": [["uniform", "制服"], ["student council", "學生會"], ["principal", "校長"], ["agree", "同意"], ["expensive", "昂貴的"], ["slippers", "拖鞋"], ["fill out", "填寫"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the reading mainly about?", "options": ["How a school tried a day without uniforms and decided to keep it.", "Why school uniforms are expensive.", "How to make a school jacket.", "The principal's favorite clothes."], "answer": 0, "explain": "文章寫學生會提議每週一天穿便服、大家的不同意見、試辦一個月，最後調查後決定保留。"},
+        {"type": "細節", "q": "Why did some parents worry about the idea?", "options": ["Their kids would be late for school.", "The uniforms were too small.", "Their kids might want to buy more expensive clothes.", "The teachers would not like it."], "answer": 2, "explain": "依據：Some parents worried that their kids would want to buy more expensive clothes."},
+        {"type": "細節", "q": "Which of these was NOT allowed on Free Clothes Friday?", "options": ["School jackets.", "Slippers.", "T-shirts.", "Sneakers."], "answer": 1, "explain": "規則寫 no slippers，不能穿拖鞋。學校外套反而是朝會時一定要穿的；T 恤和球鞋沒有被禁止。"},
+        {"type": "推論", "q": "What can we learn from the survey results?", "options": ["Most students and more than half of the teachers liked Free Clothes Friday.", "The teachers liked it more than the students.", "Nobody liked it.", "Only the students answered the survey."], "answer": 0, "explain": "85% 的學生、60% 的老師想保留，都超過一半；學生的比例比老師高，所以 B 錯。"},
+        {"type": "字義", "q": "What does “fill out” mean in “fill out a short survey”?", "options": ["Throw away.", "Fold in half.", "Write answers on.", "Read aloud."], "answer": 2, "explain": "學生會請大家 fill out 調查表，之後才有 85%、60% 的結果，所以是「填寫」。"}
+      ],
+      "translation": "在山坡國中，學生每天都必須穿制服。今年，學生會向校長提出一個改變：可不可以讓學生每週有一天穿自己的衣服？\n\n不是每個人都同意。有些學生說，穿制服早上比較省時間，因為不用想要穿什麼。有些家長擔心孩子會想買更貴的衣服。但很多學生說，穿自己的衣服能幫助他們表現自己。\n\n最後，校長決定試辦一個月的「便服星期五」。規定有幾條：不能穿拖鞋，衣服上不能有不雅的字，朝會時還是要穿學校外套。\n\n一個月後，學生會請大家填一份簡短的問卷。85% 的學生和 60% 的老師想保留便服星期五。所以現在每週都有便服日。"
+    },
+    {
+      "id": "r44",
+      "title": "Used Book Sale",
+      "genre": "公告／計算",
+      "passage": "Riverside Library — Used Book Sale\n\nDo you love books? Come to our used book sale and find something new to read!\n\n• Dates: Saturday, January 9, and Sunday, January 10\n• Time: 9:00 a.m. to 5:00 p.m.\n• Place: First floor, Riverside Library\n\nPrices:\n• Children's books: NT$20 each\n• Novels and comic books: NT$30 each\n• Large picture books and cookbooks: NT$50 each\n• Special deal: Fill a bag for NT$200! (Bags are given out at the door.)\n\nAll the money will be used to buy new books for the library.\n\nDo you want to give us your old books? Bring them to the front desk before January 5. We cannot take textbooks, magazines, or books with missing pages.",
+      "vocab": [["used", "用過的；二手的"], ["sale", "拍賣；特賣"], ["novel", "小說"], ["comic book", "漫畫書"], ["cookbook", "食譜書"], ["deal", "優惠"], ["textbook", "教科書"], ["magazine", "雜誌"]],
+      "questions": [
+        {"type": "主旨", "q": "What is this notice about?", "options": ["How to write a cookbook.", "The library's new opening hours.", "A sale of used books at the library.", "How to borrow books."], "answer": 2, "explain": "標題是 Used Book Sale，內容是二手書特賣的日期、價格和捐書方式。"},
+        {"type": "計算", "q": "Kevin buys three novels and two cookbooks. How much does he pay?", "options": ["NT$150.", "NT$190.", "NT$200.", "NT$250."], "answer": 1, "explain": "小說每本 30 元：30 × 3 = 90；食譜書每本 50 元：50 × 2 = 100。90 + 100 = 190 元。"},
+        {"type": "計算", "q": "Amy wants eight novels, and they all fit in one bag. How much can she save if she fills a bag instead of paying for each book?", "options": ["NT$20.", "NT$30.", "NT$240.", "NT$40."], "answer": 3, "explain": "一本一本買：30 × 8 = 240 元；裝一袋只要 200 元。240 − 200 = 40 元，省 40 元。"},
+        {"type": "細節", "q": "What will the money from the sale be used for?", "options": ["Buying new books for the library.", "Having a party.", "Fixing the first floor.", "Paying the library workers."], "answer": 0, "explain": "依據：All the money will be used to buy new books for the library."},
+        {"type": "推論", "q": "Which of these can you NOT give to the library?", "options": ["A children's storybook.", "An old math textbook.", "A comic book.", "A cookbook."], "answer": 1, "explain": "依據：We cannot take textbooks, magazines, or books with missing pages. 數學課本是教科書，所以不收。"}
+      ],
+      "translation": "河濱圖書館——二手書特賣\n\n你喜歡書嗎？來我們的二手書特賣，找些新的書來讀吧！\n\n• 日期：1 月 9 日星期六、1 月 10 日星期日\n• 時間：上午 9:00 到下午 5:00\n• 地點：河濱圖書館一樓\n\n價格：\n• 童書：每本 20 元\n• 小說和漫畫：每本 30 元\n• 大本繪本和食譜書：每本 50 元\n• 特別優惠：一袋裝滿 200 元！（袋子在門口發放。）\n\n所有收入將用來為圖書館買新書。\n\n想把舊書捐給我們嗎？請在 1 月 5 日前送到服務台。我們不收教科書、雜誌，或缺頁的書。"
+    },
+    {
+      "id": "r45",
+      "title": "Morning Star Breakfast Shop",
+      "genre": "菜單／計算",
+      "passage": "Morning Star Breakfast Shop\n\nGood morning! Everything is made fresh when you order.\n\nSandwiches\n• Egg sandwich: NT$35\n• Ham and egg sandwich: NT$45\n• Tuna sandwich: NT$45\n• Add cheese: +NT$10\n\nOthers\n• Radish cake with egg: NT$40\n• Pancake with honey: NT$50\n\nDrinks (Medium / Large)\n• Soy milk: NT$20 / NT$25\n• Milk tea: NT$25 / NT$30\n• Coffee: NT$35 / NT$45\n\nBreakfast set: any sandwich + any medium drink, NT$10 off.\n\nOpen every day, 6:00 a.m. to 11:00 a.m.\nOrder on our app and pick up your food without waiting in line!",
+      "vocab": [["breakfast", "早餐"], ["sandwich", "三明治"], ["tuna", "鮪魚"], ["radish cake", "蘿蔔糕"], ["honey", "蜂蜜"], ["soy milk", "豆漿"], ["pick up", "取（餐）"], ["wait in line", "排隊"]],
+      "questions": [
+        {"type": "細節", "q": "What time does the shop close?", "options": ["6:00 a.m.", "10:00 a.m.", "12:00 p.m.", "11:00 a.m."], "answer": 3, "explain": "依據：Open every day, 6:00 a.m. to 11:00 a.m. 早上 6 點是開門時間。"},
+        {"type": "計算", "q": "Ann orders a ham and egg sandwich with cheese and a large milk tea. How much does she pay?", "options": ["NT$75.", "NT$80.", "NT$85.", "NT$70."], "answer": 2, "explain": "火腿蛋三明治 45 + 加起司 10 + 大杯奶茶 30 = 85 元。套餐只能配中杯飲料，她點大杯，所以沒有折扣。"},
+        {"type": "計算", "q": "Ben orders a breakfast set: a tuna sandwich and a medium soy milk. How much does he pay?", "options": ["NT$55.", "NT$65.", "NT$45.", "NT$60."], "answer": 0, "explain": "鮪魚三明治 45 + 中杯豆漿 20 = 65，套餐減 10 元，付 55 元。B 忘了扣套餐折扣。"},
+        {"type": "推論", "q": "Why might busy students like to use the shop's app?", "options": ["The food is cheaper on the app.", "They don't need to wait in line.", "They can get free coffee.", "The shop stays open later for app users."], "answer": 1, "explain": "依據：Order on our app and pick up your food without waiting in line! 趕時間的學生用 app 點餐就不用排隊。其他選項菜單都沒有寫。"},
+        {"type": "主旨", "q": "What kind of reading is this?", "options": ["A recipe for sandwiches.", "A job ad for a breakfast shop.", "A breakfast shop menu.", "A school lunch notice."], "answer": 2, "explain": "內容列出早餐店的餐點、飲料價格、套餐優惠和營業時間，是早餐店的菜單。"}
+      ],
+      "translation": "晨星早餐店\n\n早安！所有餐點都是點了才現做。\n\n三明治\n• 蛋三明治：35 元\n• 火腿蛋三明治：45 元\n• 鮪魚三明治：45 元\n• 加起司：+10 元\n\n其他\n• 蘿蔔糕加蛋：40 元\n• 蜂蜜鬆餅：50 元\n\n飲料（中杯／大杯）\n• 豆漿：20 元／25 元\n• 奶茶：25 元／30 元\n• 咖啡：35 元／45 元\n\n早餐套餐：任一三明治＋任一中杯飲料，減 10 元。\n\n每天營業，上午 6:00 到 11:00。\n用我們的 app 點餐，取餐不用排隊！"
+    },
+    {
+      "id": "r46",
+      "title": "The Secret of Chameleon Colors",
+      "genre": "科學知識",
+      "passage": "Many people believe that chameleons change color to hide. In fact, scientists have found that this is not the main reason.\n\nA chameleon's skin has special cells with tiny crystals inside. When the chameleon is calm, the crystals are packed close together, and the skin looks green or brown. When it gets excited, the crystals move apart. This changes the way light bounces off the skin, and bright colors like red, yellow, or blue appear.\n\nSo why do chameleons do this? Mostly to send messages to other chameleons. A male may show bright colors to scare away another male or to attract a female. A dark color can mean the animal is angry or afraid.\n\nChameleons also use color to control their body temperature. On a cold morning, a chameleon may turn darker so that it can take in more heat from the sun. Of course, their natural green and brown colors still help them hide among the leaves.",
+      "vocab": [["chameleon", "變色龍"], ["cell", "細胞"], ["crystal", "晶體"], ["calm", "平靜的"], ["bounce off", "反彈；反射"], ["attract", "吸引"], ["temperature", "溫度"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the reading mainly about?", "options": ["Where chameleons live.", "How and why chameleons change color.", "What chameleons eat.", "Why people keep chameleons as pets."], "answer": 1, "explain": "文章說明變色龍皮膚變色的原理（晶體移動），以及變色的原因（傳遞訊息、控制體溫）。"},
+        {"type": "細節", "q": "What happens to the crystals in a chameleon's skin when it gets excited?", "options": ["They move apart.", "They disappear.", "They get bigger.", "They turn green."], "answer": 0, "explain": "依據：When it gets excited, the crystals move apart. 平靜時晶體才是緊密排在一起。"},
+        {"type": "細節", "q": "According to scientists, what is the main reason chameleons change color?", "options": ["To hide from enemies.", "To find food.", "To send messages to other chameleons.", "To fall asleep."], "answer": 2, "explain": "第一句說「為了躲藏」不是主要原因；第三段說 Mostly to send messages to other chameleons. 主要是和其他變色龍溝通。"},
+        {"type": "推論", "q": "Why does a chameleon turn darker on a cold morning?", "options": ["It is angry.", "It is sleepy.", "It wants to hide among the leaves.", "Dark colors help it take in more heat."], "answer": 3, "explain": "依據：a chameleon may turn darker so that it can take in more heat from the sun. 深色比較能吸收陽光的熱，所以冷的早上牠會變深色來取暖。"},
+        {"type": "指涉", "q": "In the third paragraph, what does “this” in “So why do chameleons do this?” mean?", "options": ["Hide among the leaves.", "Change their colors.", "Scare away females.", "Eat crystals."], "answer": 1, "explain": "上一段說明變色龍怎麼變出鮮豔的顏色，接著問「牠們為什麼要這樣做」，this 指的是改變顏色。"}
+      ],
+      "translation": "很多人以為變色龍變色是為了躲藏。事實上，科學家發現這不是主要原因。\n\n變色龍的皮膚裡有特殊的細胞，細胞裡有細小的晶體。變色龍平靜時，晶體緊密地排在一起，皮膚看起來是綠色或褐色。當牠激動時，晶體會散開，改變光線從皮膚反射的方式，於是出現紅、黃、藍這些鮮豔的顏色。\n\n那變色龍為什麼要這樣做呢？主要是為了傳遞訊息給其他變色龍。雄性可能會展現鮮豔的顏色，嚇走另一隻雄性或吸引雌性。深色則可能代表這隻動物在生氣或害怕。\n\n變色龍也會用顏色來控制體溫。在寒冷的早上，變色龍可能會變深色，好吸收更多陽光的熱。當然，牠們原本的綠色和褐色仍然能幫助牠們躲在樹葉之間。"
+    },
+    {
+      "id": "r47",
+      "title": "Ask Mr. Chen: Three Is a Crowd?",
+      "genre": "書信／建議專欄",
+      "passage": "Dear Mr. Chen,\n\nMy best friend, Hannah, and I have been friends since first grade. We always ate lunch together and walked home together. But this semester, a new girl named Ivy joined our class, and Hannah spends a lot of time with her. Yesterday, they went to the movies and didn't ask me. I feel left out. Should I tell Hannah to stop being friends with Ivy?\n\nLonely Lucy\n\nDear Lucy,\n\nI understand why you feel hurt. Watching a close friend spend time with someone new can be hard. But asking Hannah to choose between you and Ivy is not a good idea. It may push her away.\n\nInstead, try talking to Hannah alone. Tell her honestly that you miss her, but don't blame her. You might also try to get to know Ivy. Maybe the three of you can do something together, like studying for a test or going to the night market.\n\nRemember, friendship is not a pie. When your friend makes a new friend, it doesn't mean there is less love left for you.\n\nMr. Chen",
+      "vocab": [["semester", "學期"], ["left out", "被冷落的；被排除在外的"], ["hurt", "受傷的；難過的"], ["choose", "選擇"], ["push away", "推開；疏遠"], ["honestly", "誠實地"], ["blame", "責怪"], ["friendship", "友誼"]],
+      "questions": [
+        {"type": "主旨", "q": "What is Lucy's problem?", "options": ["Her best friend is spending a lot of time with a new classmate.", "She failed a test.", "She has no money for the movies.", "She had a fight with Ivy."], "answer": 0, "explain": "Lucy 說好朋友 Hannah 這學期常和新同學 Ivy 在一起，還沒找她去看電影，讓她覺得被冷落。她沒有和 Ivy 吵架。"},
+        {"type": "細節", "q": "What did Hannah and Ivy do yesterday?", "options": ["They studied for a test.", "They went to the night market.", "They ate lunch with Lucy.", "They went to the movies."], "answer": 3, "explain": "依據：Yesterday, they went to the movies and didn't ask me. 讀書和逛夜市是陳老師的建議。"},
+        {"type": "細節", "q": "Which of these does Mr. Chen NOT suggest?", "options": ["Talking to Hannah alone.", "Getting to know Ivy.", "Asking Hannah to stop seeing Ivy.", "Doing something together, the three of them."], "answer": 2, "explain": "陳老師說 asking Hannah to choose between you and Ivy is not a good idea，所以他不建議叫 Hannah 不要和 Ivy 來往。A、B、D 都是他的建議。"},
+        {"type": "字義", "q": "What does “left out” mean in Lucy's letter?", "options": ["Very tired.", "Not included by others.", "Angry at yourself.", "Happy to be alone."], "answer": 1, "explain": "她們去看電影沒有找 Lucy，所以她覺得 left out，意思是「被排除在外、被冷落」。"},
+        {"type": "推論", "q": "What does Mr. Chen mean by “friendship is not a pie”?", "options": ["Having a new friend doesn't mean there is less love for old friends.", "Friends should share their food.", "Eating too much pie is bad for you.", "Friendships end very quickly."], "answer": 0, "explain": "派切給別人，自己的就變少；陳老師說友誼不像派，下一句也解釋：朋友交了新朋友，不代表留給你的愛就變少。"}
+      ],
+      "translation": "親愛的陳老師：\n\n我和最好的朋友漢娜從一年級就是好朋友了。我們總是一起吃午餐、一起走路回家。可是這學期，班上來了一個叫艾薇的新同學，漢娜花很多時間和她在一起。昨天她們去看電影，沒有找我。我覺得被冷落了。我應該叫漢娜不要和艾薇當朋友嗎？\n\n寂寞的露西\n\n親愛的露西：\n\n我了解你為什麼難過。看著好朋友和新朋友在一起，確實不好受。可是要漢娜在你和艾薇之間二選一，並不是好主意，這可能會把她推得更遠。\n\n你可以試著單獨和漢娜聊聊，誠實地告訴她你很想念她，但不要責怪她。你也可以試著認識艾薇。也許你們三個可以一起做些事，像是一起準備考試或去逛夜市。\n\n記住，友誼不是一塊派。朋友交了新朋友，並不代表留給你的愛就變少了。\n\n陳老師"
+    },
+    {
+      "id": "r48",
+      "title": "The Relay Race",
+      "genre": "日記",
+      "passage": "Saturday, October 24\n\nToday was our school's Sports Day. I was the last runner for our class in the 4 × 100 meter relay. I was so nervous that I couldn't eat breakfast.\n\nWhen the race started, our team did well. Jessie ran first and was in second place. Then Andy got the baton and passed one runner, so we were first! But when Andy handed the baton to Mei, she dropped it. By the time she picked it up, we were in fourth place.\n\nWhen I got the baton, I just ran as fast as I could. I passed two runners, but I couldn't catch the last one. We finished in second place.\n\nAfter the race, Mei was crying. She said it was all her fault. I told her that without her, we wouldn't even have a team. Our teacher said she was proud of us because we never gave up. Then the whole class shared the cookies Mei's mom had made. Second place tasted pretty sweet.",
+      "vocab": [["relay", "接力賽"], ["nervous", "緊張的"], ["baton", "接力棒"], ["pass", "超越"], ["hand", "遞交"], ["fault", "過錯"], ["give up", "放棄"], ["proud", "驕傲的"]],
+      "questions": [
+        {"type": "主旨", "q": "What is this diary mainly about?", "options": ["How to make cookies.", "What the writer ate for breakfast.", "The class relay race on Sports Day.", "Mei's mom."], "answer": 2, "explain": "日記從賽前緊張寫到比賽經過、掉棒、最後拿第二名，主要寫運動會的大隊接力。"},
+        {"type": "細節", "q": "Who dropped the baton?", "options": ["Jessie.", "Mei.", "Andy.", "The writer."], "answer": 1, "explain": "依據：when Andy handed the baton to Mei, she dropped it."},
+        {"type": "計算", "q": "How far did the whole team run in the relay?", "options": ["400 meters.", "100 meters.", "200 meters.", "800 meters."], "answer": 0, "explain": "4 × 100 公尺接力：四個人各跑 100 公尺，全隊共 4 × 100 = 400 公尺。"},
+        {"type": "推論", "q": "Why did the writer tell Mei, “Without you, we wouldn't even have a team”?", "options": ["Mei was the fastest runner.", "Mei was the team captain.", "Mei brought cookies.", "The writer wanted to make Mei feel better."], "answer": 3, "explain": "Mei 掉棒後哭著說都是她的錯，作者這樣說是要安慰她：她也是團隊重要的一員。文章沒說她最快或是隊長。"},
+        {"type": "推論", "q": "What does the writer mean by “Second place tasted pretty sweet”?", "options": ["The cookies were too sweet.", "The writer still wanted first place.", "The writer felt happy with second place.", "The writer didn't like the cookies."], "answer": 2, "explain": "大家沒有放棄、老師說以他們為榮、全班一起吃餅乾，作者覺得第二名也很美好，「甜」是說心情很好。"}
+      ],
+      "translation": "10 月 24 日 星期六\n\n今天是學校運動會。我是我們班 4 × 100 公尺接力的最後一棒。我緊張到吃不下早餐。\n\n比賽開始時，我們隊表現很好。潔西跑第一棒，跑在第二名。接著安迪接棒，超越了一個人，我們變成第一名！可是安迪把棒子交給小美時，她掉棒了。等她撿起來，我們已經落到第四名。\n\n我接到棒子後，只是拚命地跑。我超越了兩個人，可是追不到最前面那一個。我們最後得到第二名。\n\n比賽結束後，小美在哭，她說都是她的錯。我告訴她，沒有她，我們連隊伍都組不成。老師說她以我們為榮，因為我們從來沒有放棄。然後全班一起分享小美媽媽做的餅乾。第二名的滋味其實挺甜的。"
+    },
+    {
+      "id": "r49",
+      "title": "The Man on the Fifth Floor",
+      "genre": "故事",
+      "passage": "Mr. Tsai lived alone on the fifth floor. He hardly ever spoke to his neighbors, and some children in the building were a little afraid of him because he never smiled.\n\nOne day, Jun saw Mr. Tsai carrying a large, flat package up the stairs. The elevator was broken, and the old man was breathing hard. Jun ran over and said, \"Let me help.\" Together they carried it to Mr. Tsai's door.\n\nWhen the door opened, Jun couldn't believe his eyes. The walls were covered with paintings of mountains, the sea, and a smiling woman. \"My wife,\" Mr. Tsai said quietly. \"She passed away three years ago. Painting helps me remember her.\"\n\nAfter that, Jun visited every Sunday, and Mr. Tsai taught him how to paint. In the spring, Jun put up some of Mr. Tsai's paintings in the building's lobby. Neighbors stopped to look at them and started to say hello to the old man. Now Mr. Tsai smiles quite often.",
+      "vocab": [["hardly ever", "幾乎從不"], ["neighbor", "鄰居"], ["package", "包裹"], ["elevator", "電梯"], ["breathe", "呼吸"], ["pass away", "過世"], ["lobby", "大廳"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the story mainly about?", "options": ["How to fix a broken elevator.", "Why Jun is afraid of painting.", "How to paint mountains and the sea.", "How a boy's kindness helped a lonely old man."], "answer": 3, "explain": "故事寫 Jun 幫忙搬東西，因此認識獨居的蔡先生，還把他的畫掛到大廳，讓鄰居開始跟他打招呼，蔡先生也變得常笑。"},
+        {"type": "細節", "q": "Why was Mr. Tsai breathing hard?", "options": ["He was carrying a large package up the stairs because the elevator was broken.", "He was sick.", "He was running to catch a bus.", "He was angry with Jun."], "answer": 0, "explain": "依據：Jun saw Mr. Tsai carrying a large, flat package up the stairs. The elevator was broken, and the old man was breathing hard."},
+        {"type": "推論", "q": "Why were some children in the building afraid of Mr. Tsai?", "options": ["He often shouted at them.", "He hardly talked and never smiled.", "He had a big dog.", "He painted at night."], "answer": 1, "explain": "依據：He hardly ever spoke to his neighbors... because he never smiled. 他很少說話、從不微笑，所以孩子有點怕他。"},
+        {"type": "字義", "q": "What does “passed away” mean in the third paragraph?", "options": ["Moved to another city.", "Went on a trip.", "Died.", "Got lost."], "answer": 2, "explain": "蔡先生說畫畫幫助他記得妻子，可見妻子已經不在了，passed away 是「過世」的委婉說法。"},
+        {"type": "推論", "q": "Why did the neighbors start to say hello to Mr. Tsai?", "options": ["Mr. Tsai paid them.", "The elevator was fixed.", "Jun told them they had to.", "They saw his paintings and got to know him better."], "answer": 3, "explain": "Jun 把蔡先生的畫掛在大廳，鄰居停下來看畫之後才開始跟他打招呼，可見是畫讓大家認識了他。"}
+      ],
+      "translation": "蔡先生一個人住在五樓。他幾乎從不跟鄰居說話，大樓裡有些孩子有點怕他，因為他從來不笑。\n\n有一天，阿俊看到蔡先生搬著一個又大又扁的包裹爬樓梯。電梯壞了，老先生喘得很厲害。阿俊跑過去說：「我來幫忙。」他們一起把包裹搬到蔡先生家門口。\n\n門一打開，阿俊簡直不敢相信自己的眼睛。牆上掛滿了畫：山、海，還有一位微笑的女士。「那是我太太，」蔡先生輕聲說，「她三年前過世了。畫畫能幫助我記得她。」\n\n從那以後，阿俊每個星期天都去拜訪，蔡先生教他畫畫。到了春天，阿俊把蔡先生的幾幅畫掛在大樓大廳。鄰居們停下來欣賞，也開始跟這位老先生打招呼。現在蔡先生常常露出笑容。"
+    },
+    {
+      "id": "r50",
+      "title": "A Cold Night and a Sweet Idea",
+      "genre": "歷史小故事",
+      "passage": "One cold night in 1905, an 11-year-old boy named Frank Epperson mixed some soda powder with water on his porch in San Francisco. He left the cup outside with a wooden stick in it and forgot all about it.\n\nThe next morning, Frank found that the drink had frozen with the stick standing up in it. He pulled it out of the cup and tasted it. It was a sweet, icy treat on a stick! He called it the \"Epsicle\" and shared it with his friends.\n\nMany years later, in 1923, Frank started selling his frozen treats at an amusement park. They were a big hit. Frank's own children called them \"Pop's 'sicle,\" because \"Pop\" means \"Dad.\" So the name was changed to \"Popsicle.\"\n\nToday, people around the world enjoy ice pops on hot summer days. And it all started with a boy who forgot to bring his drink inside.",
+      "vocab": [["powder", "粉末"], ["porch", "門廊"], ["wooden", "木製的"], ["stick", "棍子"], ["freeze", "結冰（過去分詞 frozen）"], ["treat", "點心；好吃的東西"], ["amusement park", "遊樂園"], ["hit", "受歡迎的東西"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the reading mainly about?", "options": ["How to make soda at home.", "How the popsicle was invented by accident.", "Life in San Francisco long ago.", "Fun games for summer."], "answer": 1, "explain": "文章講 Frank 不小心把飲料留在屋外結冰，發明了冰棒，後來還拿去賣、改了名字。"},
+        {"type": "計算", "q": "Frank was 11 years old in 1905. How old was he in 1923?", "options": ["18.", "23.", "29.", "34."], "answer": 2, "explain": "1923 − 1905 = 18 年，11 + 18 = 29 歲。18 只是相隔的年數。"},
+        {"type": "細節", "q": "Why did Frank's drink freeze?", "options": ["He put it in the fridge.", "He added ice to it.", "He used a special powder.", "He left it outside on a cold night."], "answer": 3, "explain": "依據：One cold night... He left the cup outside... and forgot all about it. 寒冷的夜晚放在屋外，所以結冰了。"},
+        {"type": "細節", "q": "Where did Frank start selling his frozen treats in 1923?", "options": ["At an amusement park.", "At his school.", "At a supermarket.", "At the beach."], "answer": 0, "explain": "依據：in 1923, Frank started selling his frozen treats at an amusement park."},
+        {"type": "推論", "q": "Why did Frank's children call the treats “Pop's 'sicle”?", "options": ["The treats made a popping sound.", "The treats were very popular.", "The treats were their dad's invention.", "The treats were made of soda pop."], "answer": 2, "explain": "文章說 \"Pop\" means \"Dad.\" 孩子們叫它「爸爸的冰棒」，因為這是他們爸爸發明的。"}
+      ],
+      "translation": "1905 年一個寒冷的夜晚，一個名叫法蘭克・艾柏森的 11 歲男孩在舊金山家門廊上把汽水粉和水混在一起。他把杯子留在屋外，杯裡插著一根木棒，然後就完全忘了這件事。\n\n隔天早上，法蘭克發現飲料結冰了，木棒直直地插在裡面。他把它從杯子裡拔出來嚐了一口：這是一根插在棒子上、甜甜冰冰的點心！他把它取名為「艾柏冰棒」（Epsicle），和朋友們分享。\n\n很多年後，1923 年，法蘭克開始在一座遊樂園賣他的冰點心，結果大受歡迎。法蘭克自己的孩子把它叫做「爸爸的冰棒」（Pop's 'sicle），因為 Pop 是「爸爸」的意思。於是名字就改成了「Popsicle」。\n\n今天，全世界的人都會在炎熱的夏天吃冰棒。而這一切，都是從一個忘了把飲料拿進屋的男孩開始的。"
     }
   ]
 }
