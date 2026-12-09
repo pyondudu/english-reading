@@ -112,9 +112,32 @@ function ensureLogSheet(ss) {
   return sheet;
 }
 
+/** 每週摘要被清空或算錯時，手動執行一次：重寫公式，並刪掉「紀錄」裡清空後留下的空白列 */
+function rebuildSummary() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const log = ensureLogSheet(ss);
+  let removed = 0;
+  for (let r = log.getLastRow(); r >= 2; r--) {
+    const row = log.getRange(r, 1, 1, HEADERS.length - 1).getValues()[0];
+    if (row.every(function (v) { return v === ""; })) {
+      log.deleteRow(r);
+      removed++;
+    }
+  }
+  let sheet = ss.getSheetByName(SUMMARY_SHEET);
+  if (!sheet) sheet = ss.insertSheet(SUMMARY_SHEET);
+  writeSummaryFormulas(sheet);
+  Logger.log("完成：已重寫「" + SUMMARY_SHEET + "」公式，刪掉「" + LOG_SHEET + "」空白列 " + removed + " 列");
+}
+
 function ensureSummarySheet(ss) {
   let sheet = ss.getSheetByName(SUMMARY_SHEET);
   if (sheet) {
+    // 公式被清掉時自動補回
+    if (sheet.getRange("A2").getFormula() === "") {
+      writeSummaryFormulas(sheet);
+      return sheet;
+    }
     // 舊版欄名「平均看不懂字數」改成「平均看懂程度」
     if (sheet.getRange("E1").getValue() === "平均看不懂字數") {
       sheet.getRange("E1").setValue("平均看懂程度");
@@ -123,6 +146,15 @@ function ensureSummarySheet(ss) {
     return sheet;
   }
   sheet = ss.insertSheet(SUMMARY_SHEET);
+  writeSummaryFormulas(sheet);
+  return sheet;
+}
+
+function writeSummaryFormulas(sheet) {
+  sheet.clearContents();
+  sheet.protect().setDescription("公式自動計算，請不要修改").setWarningOnly(true);
+  sheet.getProtections(SpreadsheetApp.ProtectionType.SHEET).slice(1)
+    .forEach(function (p) { p.remove(); });
 
   const L = "'" + LOG_SHEET + "'!";
   const head = ["週（從週一起）", "練習次數", "平均答對率", "平均用時", "平均看懂程度"]
@@ -160,7 +192,6 @@ function ensureSummarySheet(ss) {
   sheet.getRange("D2:D").setNumberFormat("[m]:ss");
   sheet.getRange("E2:E").setNumberFormat("0%");
   sheet.setColumnWidth(1, 130);
-  return sheet;
 }
 
 function clean(v) {
