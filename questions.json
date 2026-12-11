@@ -751,6 +751,66 @@
         {"type": "推論", "q": "Why did Frank's children call the treats “Pop's 'sicle”?", "options": ["The treats made a popping sound.", "The treats were very popular.", "The treats were their dad's invention.", "The treats were made of soda pop."], "answer": 2, "explain": "文章說 \"Pop\" means \"Dad.\" 孩子們叫它「爸爸的冰棒」，因為這是他們爸爸發明的。"}
       ],
       "translation": "1905 年一個寒冷的夜晚，一個名叫法蘭克・艾柏森的 11 歲男孩在舊金山家門廊上把汽水粉和水混在一起。他把杯子留在屋外，杯裡插著一根木棒，然後就完全忘了這件事。\n\n隔天早上，法蘭克發現飲料結冰了，木棒直直地插在裡面。他把它從杯子裡拔出來嚐了一口：這是一根插在棒子上、甜甜冰冰的點心！他把它取名為「艾柏冰棒」（Epsicle），和朋友們分享。\n\n很多年後，1923 年，法蘭克開始在一座遊樂園賣他的冰點心，結果大受歡迎。法蘭克自己的孩子把它叫做「爸爸的冰棒」（Pop's 'sicle），因為 Pop 是「爸爸」的意思。於是名字就改成了「Popsicle」。\n\n今天，全世界的人都會在炎熱的夏天吃冰棒。而這一切，都是從一個忘了把飲料拿進屋的男孩開始的。"
+    },
+    {
+      "id": "r51",
+      "title": "Where Does Our Pocket Money Go?",
+      "genre": "調查／圖表",
+      "passage": "Mr. Huang's class wanted to know how students spend their pocket money. All 40 students in the class answered one question: \"What do you spend most of your pocket money on?\" Each student chose only one answer. Here are the results:\n\n• Snacks and drinks: 35%\n• Games and apps: 25%\n• Books and comics: 15%\n• Saving it: 15%\n• Other things: 10%\n\nMany students were surprised by the results. \"I never thought about it before,\" said Amy. \"I buy a drink almost every day, and that's where my money goes.\"\n\nAfter the survey, Mr. Huang gave the class a small challenge. For one month, each student will write down every dollar they spend. At the end of the month, they will look at their notes and decide what they really need.",
+      "vocab": [["pocket money", "零用錢"], ["spend", "花（錢）"], ["survey", "調查"], ["result", "結果"], ["snack", "零食"], ["save", "存（錢）"], ["challenge", "挑戰"], ["decide", "決定"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the reading mainly about?", "options": ["Why students should not buy snacks.", "How Amy saves her money.", "A class survey about pocket money and a plan after it.", "How much money students get each month."], "answer": 2, "explain": "文章先講調查的問題和結果，再講黃老師之後給的挑戰，C 能包住整篇。A 文章沒說不能買零食；B 艾米說的是錢都花在飲料，不是存錢；D 文章沒提到。"},
+        {"type": "計算", "q": "How many students spend most of their pocket money on games and apps?", "options": ["25.", "10.", "15.", "4."], "answer": 1, "explain": "全班 40 人，遊戲和 app 佔 25%：40 × 25% = 10 人。題目問的是人數，25 是百分比，不是人數。"},
+        {"type": "計算", "q": "How many more students chose snacks and drinks than books and comics?", "options": ["20.", "14.", "6.", "8."], "answer": 3, "explain": "零食飲料 40 × 35% = 14 人，書和漫畫 40 × 15% = 6 人，14 − 6 = 8 人。20 是百分比相差多少，不是人數；14 和 6 只算了其中一邊。"},
+        {"type": "細節", "q": "What will each student do during the one-month challenge?", "options": ["Write down every dollar they spend.", "Stop buying drinks.", "Give their pocket money to Mr. Huang.", "Buy more books and comics."], "answer": 0, "explain": "依據：each student will write down every dollar they spend. 其他三個做法文章都沒提到。"},
+        {"type": "推論", "q": "Why did Mr. Huang give the class the challenge?", "options": ["He wanted students to buy more books.", "He wanted students to see clearly where their money goes.", "He wanted to know how much money he spends.", "The students asked for more pocket money."], "answer": 1, "explain": "學生要記下每一塊錢，月底再看紀錄決定真正需要什麼，可知老師想讓他們看清楚錢花到哪裡去。A、C、D 文章都沒提到。"}
+      ],
+      "translation": "黃老師的班上想知道同學怎麼花零用錢。全班 40 位同學回答了一個問題：「你的零用錢大多花在什麼上面？」每人只能選一個答案。結果如下：\n\n• 零食和飲料：35%\n• 遊戲和 app：25%\n• 書和漫畫：15%\n• 存起來：15%\n• 其他：10%\n\n很多同學對結果感到驚訝。「我以前從來沒想過這件事。」艾米說，「我幾乎每天都買一杯飲料，我的錢就是花在那裡。」\n\n調查之後，黃老師給全班一個小挑戰：接下來一個月，每位同學都要記下自己花的每一塊錢。月底時，他們會看看自己的紀錄，決定什麼才是真正需要的。"
+    },
+    {
+      "id": "r52",
+      "title": "Just Ten More Minutes",
+      "genre": "故事",
+      "passage": "Every evening, Kevin told himself, \"Just ten more minutes,\" and played games on his phone. But ten minutes always became an hour. His homework was often unfinished, and he went to bed late.\n\nOne Monday, his older sister Lily made a deal with him. \"Do your homework first, then play for thirty minutes. If you keep this rule for five school days, I'll take you to the new comic shop on Saturday.\"\n\nKevin agreed, but it was hard. On Tuesday, he wanted to stop his homework after twenty minutes. On Wednesday, his friends asked him to join an online game at 7:00. He said, \"Later.\"\n\nBy Friday, something strange happened. He finished his homework at 8:15, played for thirty minutes, and still had time to read before bed. He felt less tired in class, and his math quiz score went from 60 to 85.\n\nOn Saturday, Lily took him to the comic shop. Kevin picked a comic, then smiled. \"You know what?\" he said. \"I think I got two prizes this week.\"",
+      "vocab": [["unfinished", "沒完成的"], ["deal", "約定"], ["rule", "規則"], ["agree", "同意"], ["join", "加入"], ["strange", "奇怪的"], ["quiz", "小考"], ["prize", "獎品"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the best title for this story?", "options": ["The New Comic Shop", "Kevin's Math Quiz", "An Online Game with Friends", "Homework First, Games Later"], "answer": 3, "explain": "整個故事都在講凱文答應「先寫功課、再玩遊戲」之後的改變，D 最能概括全文。A、B、C 都只是故事裡的一小段。"},
+        {"type": "計算", "q": "On Friday, what time did Kevin stop playing games?", "options": ["8:45.", "8:30.", "9:15.", "7:00."], "answer": 0, "explain": "依據：He finished his homework at 8:15, played for thirty minutes. 8:15 再加 30 分鐘 = 8:45。7:00 是星期三朋友找他玩的時間。"},
+        {"type": "主旨", "q": "What does the story mainly want to tell us?", "options": ["Older sisters are always right.", "Comic shops are fun places to visit.", "Doing important things first can make life easier.", "Online games are bad for everyone."], "answer": 2, "explain": "凱文先做該做的事，結果有時間看書、上課比較不累、小考也進步，故事想說的就是 C。A、B 不是重點；D 太絕對，故事裡他每天還是玩了 30 分鐘。"},
+        {"type": "細節", "q": "What did Kevin do when his friends asked him to play on Wednesday?", "options": ["He joined the game at once.", "He told them, \"Later.\"", "He turned off his phone for a week.", "He asked Lily for help."], "answer": 1, "explain": "依據：his friends asked him to join an online game at 7:00. He said, \"Later.\" 其他選項文章都沒提到。"},
+        {"type": "推論", "q": "Kevin says, \"I think I got two prizes this week.\" What are the two prizes?", "options": ["The comic, and the good changes from his new habit.", "Two comics from the comic shop.", "A new phone and a comic.", "Some money and a comic."], "answer": 0, "explain": "一個獎品是姊姊帶他去買的漫畫；另一個是新習慣帶來的好處：有時間看書、比較不累、小考從 60 分進步到 85 分。B、C、D 文章都沒提到。"}
+      ],
+      "translation": "每天晚上，凱文都對自己說「再玩十分鐘就好」，然後用手機打電動。但十分鐘總是變成一個小時。他的功課常常沒寫完，也很晚才睡。\n\n某個星期一，姊姊莉莉跟他做了一個約定：「先寫功課，再玩三十分鐘。如果你連續五個上學日都遵守這個規則，星期六我就帶你去新開的漫畫店。」\n\n凱文答應了，但做起來很難。星期二，他寫了二十分鐘就想停下來。星期三，朋友找他七點一起玩線上遊戲，他說：「等一下再說。」\n\n到了星期五，奇怪的事發生了。他 8:15 就寫完功課，玩了三十分鐘，睡前還有時間看書。他上課比較不累了，數學小考也從 60 分進步到 85 分。\n\n星期六，莉莉帶他去漫畫店。凱文挑了一本漫畫，然後笑了。「妳知道嗎？」他說，「我覺得這星期我拿到了兩個獎品。」"
+    },
+    {
+      "id": "r53",
+      "title": "Less Food in the Trash",
+      "genre": "環境",
+      "passage": "Every school day, the students at Green Hill Junior High throw away a lot of lunch food. Last month, the student council decided to find out how much. For five days, they weighed all the leftover food. The total was 150 kilograms. That is about the weight of two adult men.\n\nMost of the waste was rice and vegetables. Many students said the lunch boxes were too full, and some didn't like the taste of the vegetables.\n\nSo the council tried two simple ideas. First, students could choose a small, medium, or large serving of rice. Second, the cooks asked students to vote for new vegetable dishes each week. After one month, the council weighed the leftovers again for five days. This time, the total was only 90 kilograms.\n\n\"When we throw away food, we also waste the water, energy, and money used to grow and cook it,\" said Ruby, the council leader. \"Small changes can make a big difference.\"",
+      "vocab": [["throw away", "丟掉"], ["student council", "學生會"], ["weigh", "秤重量"], ["leftover", "剩下的（食物）"], ["kilogram", "公斤"], ["waste", "浪費；廢棄物"], ["serving", "（食物的）一份"], ["vote", "投票"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the reading mainly about?", "options": ["How a school cut down its food waste with simple ideas.", "Why vegetables are good for students.", "How the cooks make new vegetable dishes.", "Why students don't like school lunch."], "answer": 0, "explain": "文章講學生會先秤出剩食有多少、試了兩個方法、一個月後剩食變少，A 能包住整篇。C、D 只講到其中一段；B 文章沒談。"},
+        {"type": "計算", "q": "Before the changes, how much food did the school throw away each day on average?", "options": ["150 kilograms.", "50 kilograms.", "30 kilograms.", "18 kilograms."], "answer": 2, "explain": "五天共 150 公斤：150 ÷ 5 = 30 公斤。150 是五天的總數，不是一天；18 是改變之後一天的量（90 ÷ 5）。"},
+        {"type": "主旨", "q": "What is Ruby's main message at the end of the reading?", "options": ["Cooking school lunch costs too much money.", "Students should eat more rice.", "The council should weigh food every month.", "Wasting less food helps in many ways, even with small changes."], "answer": 3, "explain": "露比說丟掉食物也浪費了種植和烹煮用的水、能源和錢，又說小改變也能有大不同，重點是 D。A、B、C 都不是她說的。"},
+        {"type": "細節", "q": "Which was one of the council's ideas?", "options": ["Students had to finish all their food.", "Students could choose how much rice they wanted.", "The school stopped serving vegetables.", "Students brought lunch from home."], "answer": 1, "explain": "依據：students could choose a small, medium, or large serving of rice. 其他三個做法文章都沒提到。"},
+        {"type": "推論", "q": "Why did the council weigh the leftovers again after one month?", "options": ["To find the heaviest lunch box.", "Because the first numbers were lost.", "To see if their two ideas worked.", "Because the cooks asked them to."], "answer": 2, "explain": "學生會試了兩個方法之後再秤一次，是要比較前後的數字，看看方法有沒有用。結果從 150 公斤降到 90 公斤，表示有效。其他選項文章都沒提到。"}
+      ],
+      "translation": "每個上學日，綠丘國中的學生都會丟掉很多午餐。上個月，學生會決定查出到底有多少。連續五天，他們把所有剩下的食物拿去秤重，總共是 150 公斤，大約是兩個成年男人的重量。\n\n剩食大多是白飯和青菜。很多同學說便當裝得太滿，也有人不喜歡青菜的味道。\n\n於是學生會試了兩個簡單的方法。第一，同學可以選小份、中份或大份的白飯。第二，廚房每週請同學投票選新的青菜料理。一個月後，學生會再連續五天秤剩食，這次總共只有 90 公斤。\n\n「我們丟掉食物時，也浪費了種植和烹煮它所用的水、能源和錢。」學生會會長露比說，「小小的改變，就能帶來很大的不同。」"
+    },
+    {
+      "id": "r54",
+      "title": "Winter Science Camp",
+      "genre": "公告／計算",
+      "passage": "Star Hill Junior High — Winter Science Camp\n\nDo you like building robots or doing fun experiments? Join our three-day Winter Science Camp!\n\n• Dates: January 26 (Tuesday) to January 28 (Thursday), 2027\n• Time: 9:00 a.m. to 3:30 p.m. every day\n• Place: Science Building, Room 301\n• Price: NT$1,200 for three days (lunch included)\n• Bring a friend: If you sign up together, each of you pays only NT$1,000.\n• Only 30 places. Sign up at the school office by January 15.\n\nOn the last day, each team will show its robot to parents at 2:00 p.m. Parents are welcome to come and watch for free.",
+      "vocab": [["camp", "營隊"], ["robot", "機器人"], ["experiment", "實驗"], ["include", "包含"], ["sign up", "報名"], ["place", "名額"], ["team", "隊伍"], ["welcome", "歡迎的"]],
+      "questions": [
+        {"type": "主旨", "q": "What is the main purpose of this notice?", "options": ["To tell parents when the robot show starts.", "To sell robots to students.", "To ask students to help clean the Science Building.", "To invite students to join a science camp."], "answer": 3, "explain": "整張公告在介紹冬季科學營的日期、時間、地點、費用和報名方式，目的是邀請學生參加，選 D。A 只是最後一段；B、C 公告沒提到。"},
+        {"type": "計算", "q": "Tina and her best friend sign up together. How much do they pay in all?", "options": ["NT$2,400.", "NT$2,000.", "NT$1,000.", "NT$1,200."], "answer": 1, "explain": "一起報名每人只要 1,000 元，兩人 1,000 × 2 = 2,000 元。2,400 是沒有優惠的兩人價錢；1,000 只算了一個人。"},
+        {"type": "計算", "q": "How many hours long is the whole camp (all three days)?", "options": ["6.5 hours.", "18 hours.", "19.5 hours.", "21 hours."], "answer": 2, "explain": "每天 9:00 到 3:30 是 6 小時 30 分，也就是 6.5 小時。三天：6.5 × 3 = 19.5 小時。6.5 只算了一天。"},
+        {"type": "細節", "q": "What is the last day to sign up?", "options": ["January 15.", "January 26.", "January 28.", "January 30."], "answer": 0, "explain": "依據：Sign up at the school office by January 15. 1 月 26 日是營隊第一天，28 日是最後一天。"},
+        {"type": "推論", "q": "Why does the notice say \"Only 30 places\"?", "options": ["Because the camp is free.", "Because Room 301 is the biggest room.", "Because parents will come to watch.", "To tell students to sign up early before it is full."], "answer": 3, "explain": "名額只有 30 個，額滿就不能參加，所以公告是在提醒想參加的人早點報名。營隊要收費，不是免費；B、C 文章沒有這樣說。"}
+      ],
+      "translation": "星丘國中 — 冬季科學營\n\n你喜歡做機器人或做有趣的實驗嗎？快來參加我們為期三天的冬季科學營！\n\n• 日期：2027 年 1 月 26 日（星期二）到 1 月 28 日（星期四）\n• 時間：每天上午 9:00 到下午 3:30\n• 地點：科學館 301 教室\n• 費用：三天 1,200 元（含午餐）\n• 揪朋友：一起報名的話，每人只要 1,000 元。\n• 名額只有 30 個。請在 1 月 15 日前到學校辦公室報名。\n\n最後一天下午 2:00，每一隊會向家長展示自己的機器人。歡迎家長免費來參觀。"
     }
   ]
 }
