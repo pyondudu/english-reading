@@ -16,6 +16,7 @@
   var KEY = { name: "er_nickname", history: "er_history", queue: "er_queue", today: "er_today" };
 
   var passages = [];
+  var retired = {};     // 已撤下的篇號（questions.json 的 retired）
   var byId = {};
   var quiz = null;      // 目前作答狀態
   var timerId = null;
@@ -64,6 +65,10 @@
   // ---------- 紀錄統計 ----------
   function history() { return load(KEY.history, []); }
   function attemptsOf(pid) { return history().filter(function (h) { return h.pid === pid; }); }
+  // 做過的文章（題庫撤下的，或這支手機上做過的）不再出現、不能重做
+  function isRetired(pid) { return !!retired[pid] || attemptsOf(pid).length > 0; }
+  function openPassages() { return passages.filter(function (p) { return !isRetired(p.id); }); }
+
   function bestOf(pid) {
     var list = attemptsOf(pid);
     if (!list.length) return null;
@@ -72,15 +77,10 @@
 
   var DAILY = 2;   // 每天的練習篇數
 
-  // 從還沒做過的文章挑一篇；全部做過時改挑最佳成績最低的。exclude 裡的不挑
+  // 從還沒做過、也沒撤下的文章隨機挑一篇；exclude 裡的不挑。都做完了就不挑
   function pickOne(exclude) {
-    var rest = passages.filter(function (p) { return exclude.indexOf(p.id) < 0; });
-    if (!rest.length) return null;
-    var pool = rest.filter(function (p) { return bestOf(p.id) === null; });
-    if (!pool.length) {
-      var min = Math.min.apply(null, rest.map(function (p) { return bestOf(p.id); }));
-      pool = rest.filter(function (p) { return bestOf(p.id) === min; });
-    }
+    var pool = openPassages().filter(function (p) { return exclude.indexOf(p.id) < 0; });
+    if (!pool.length) return null;
     return pool[Math.floor(Math.random() * pool.length)].id;
   }
 
@@ -88,7 +88,9 @@
     var t = load(KEY.today, null);
     var pids = [];
     if (t && t.date === todayKey()) {
-      pids = (t.pids || (t.pid ? [t.pid] : [])).filter(function (id) { return byId[id]; });
+      pids = (t.pids || (t.pid ? [t.pid] : [])).filter(function (id) {
+        return byId[id] && (!isRetired(id) || doneToday(id));
+      });
     }
     while (pids.length < DAILY) {
       var id = pickOne(pids);
@@ -100,26 +102,36 @@
   }
 
   // ---------- 首頁 ----------
+  function doneToday(pid) {
+    return history().some(function (h) { return h.pid === pid && h.time.slice(0, 10) === todayKey(); });
+  }
+
   function renderHome() {
     var name = load(KEY.name, "");
     $("hello").textContent = name + "，今天讀兩篇吧！";
 
     var box = $("today-list");
     box.innerHTML = "";
-    pickToday().forEach(function (pid, i) {
+    var picks = pickToday();
+    picks.forEach(function (pid, i) {
       var p = byId[pid];
-      var doneToday = history().some(function (h) { return h.pid === pid && h.time.slice(0, 10) === todayKey(); });
+      var done = doneToday(pid);
       var card = el("div", "card today");
-      card.appendChild(el("div", "label", "今天的練習 " + (i + 1) + (doneToday ? "（已完成 ✓）" : "")));
+      card.appendChild(el("div", "label", "今天的練習 " + (i + 1) + (done ? "（已完成 ✓）" : "")));
       card.appendChild(el("div", "today-title", p.title));
       var best = bestOf(pid);
-      card.appendChild(el("div", "muted small", p.id + "｜" + p.genre + (best === null ? "｜新的一篇" : "｜最佳 " + best + "/5，再挑戰一次")));
-      var btn = el("button", "btn block " + (doneToday ? "" : "primary"), doneToday ? "再做一次" : "開始練習 " + (i + 1));
-      btn.type = "button";
-      btn.onclick = function () { startQuiz(pid); };
-      card.appendChild(btn);
+      card.appendChild(el("div", "muted small", p.id + "｜" + p.genre + (best === null ? "｜新的一篇" : "｜答對 " + best + "/5")));
+      if (!done) {
+        var btn = el("button", "btn block primary", "開始練習 " + (i + 1));
+        btn.type = "button";
+        btn.onclick = function () { startQuiz(pid); };
+        card.appendChild(btn);
+      }
       box.appendChild(card);
     });
+    if (!picks.length) {
+      box.appendChild(el("div", "card today muted", "題庫裡的文章都做完了，新文章很快就會加進來！"));
+    }
 
     // 個人紀錄
     var hist = history();
@@ -138,7 +150,7 @@
     // 題庫列表
     var ul = $("plist");
     ul.innerHTML = "";
-    passages.forEach(function (p) {
+    openPassages().forEach(function (p) {
       var li = el("li");
       var b = el("button");
       b.type = "button";
@@ -397,7 +409,6 @@
     if (!$("unknown-card").hidden) finishUnknown("");
     next();
   }
-  $("again-btn").onclick = function () { var pid = quiz.p.id; leaveResult(function () { startQuiz(pid); }); };
   $("home-btn").onclick = function () { leaveResult(renderHome); };
   $("result-back").onclick = function () { leaveResult(renderHome); };
 
@@ -477,6 +488,7 @@
     .then(function (data) {
       passages = data.passages || [];
       passages.forEach(function (p) { byId[p.id] = p; });
+      (data.retired || []).forEach(function (id) { retired[id] = true; });
       if (!load(KEY.name, "")) show("view-name");
       else renderHome();
       flushQueue();
