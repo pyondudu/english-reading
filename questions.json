@@ -2,7 +2,7 @@
   "version": 1,
   "note": "八年級英文閱讀題庫。answer 為正確選項的位置：0=A、1=B、2=C、3=D。",
   "retired_note": "retired 裡的篇號已經做過，先從首頁、每日練習和題庫列表撤下（文章和作答紀錄都保留）。要放回某篇，把它的篇號從 retired 刪掉即可。",
-  "retired": ["r05", "r07", "r13", "r15", "r31", "r43"],
+  "retired": ["r05", "r07", "r13", "r15", "r21", "r31", "r37", "r43"],
   "passages": [
     {
       "id": "r01",
@@ -813,6 +813,418 @@
         {"type": "推論", "q": "Why does the notice say \"Only 30 places\"?", "options": ["Because the camp is free.", "Because Room 301 is the biggest room.", "Because parents will come to watch.", "To tell students to sign up early before it is full."], "answer": 3, "explain": "名額只有 30 個，額滿就不能參加，所以公告是在提醒想參加的人早點報名。營隊要收費，不是免費；B、C 文章沒有這樣說。"}
       ],
       "translation": "星丘國中 — 冬季科學營\n\n你喜歡做機器人或做有趣的實驗嗎？快來參加我們為期三天的冬季科學營！\n\n• 日期：2027 年 1 月 26 日（星期二）到 1 月 28 日（星期四）\n• 時間：每天上午 9:00 到下午 3:30\n• 地點：科學館 301 教室\n• 費用：三天 1,200 元（含午餐）\n• 揪朋友：一起報名的話，每人只要 1,000 元。\n• 名額只有 30 個。請在 1 月 15 日前到學校辦公室報名。\n\n最後一天下午 2:00，每一隊會向家長展示自己的機器人。歡迎家長免費來參觀。"
+    },
+    {
+      "id": "r55",
+      "title": "Thank You for Taking Care of Lucky",
+      "genre": "書信",
+      "passage": "Dear Mrs. Lin,\n\nThank you so much for helping us while my parents and I visited my uncle in Tainan last week. My brother had to stay home for his exams, and you helped him take care of our dog, Lucky. When we came home, Lucky ran to the door and jumped on me. He looked happy and healthy.\n\nMy brother told me that you walked Lucky every morning before you went to the market. He gave Lucky dinner every evening after school. You also watered the plants on our balcony, even though we forgot to ask you. Dad said the plants looked better than before we left!\n\nI know Lucky can be naughty. You told Mom that he took one of your gloves and hid it somewhere. We found it under our sofa yesterday, and I have washed it for you. I will bring it to you this weekend with some pineapple cakes from Tainan.\n\nIf you ever need help with your cat, Snowball, please let me know. I would be happy to feed her for you.\n\nYour neighbor,\nKevin",
+      "vocab": [
+        [
+          "take care of",
+          "照顧"
+        ],
+        [
+          "healthy",
+          "健康的"
+        ],
+        [
+          "market",
+          "市場"
+        ],
+        [
+          "water",
+          "澆水（動詞）"
+        ],
+        [
+          "balcony",
+          "陽台"
+        ],
+        [
+          "naughty",
+          "頑皮的"
+        ],
+        [
+          "glove",
+          "手套"
+        ],
+        [
+          "neighbor",
+          "鄰居"
+        ]
+      ],
+      "questions": [
+        {
+          "type": "主旨",
+          "q": "What is the main purpose of Kevin's letter?",
+          "options": [
+            "To thank Mrs. Lin for her help while his family was away.",
+            "To ask Mrs. Lin to take care of Lucky again next week.",
+            "To tell Mrs. Lin about his trip to Tainan.",
+            "To say sorry for losing Mrs. Lin's cat."
+          ],
+          "answer": 0,
+          "explain": "信一開頭就是 Thank you so much for helping us…，後面一件一件謝林太太做的事，A 能包住整封信。B 信裡沒有再請她幫忙；C 台南只提一句；D 走失的不是貓，是手套被狗藏起來。"
+        },
+        {
+          "type": "細節",
+          "q": "Who gave Lucky dinner every evening?",
+          "options": [
+            "Mrs. Lin.",
+            "Kevin.",
+            "Kevin's brother.",
+            "Kevin's dad."
+          ],
+          "answer": 2,
+          "explain": "依據：He gave Lucky dinner every evening after school. 這句的 He 是前一句的 My brother（哥哥）。林太太做的是早上遛狗，小心不要把兩個人做的事搞混。Kevin 和爸爸那週都在台南。"
+        },
+        {
+          "type": "細節",
+          "q": "When did Mrs. Lin walk Lucky?",
+          "options": [
+            "Every evening after school.",
+            "Every morning before she went to the market.",
+            "Every afternoon after lunch.",
+            "Every night before bed."
+          ],
+          "answer": 1,
+          "explain": "依據：you walked Lucky every morning before you went to the market. A 的「每天晚上放學後」是哥哥餵狗的時間，選項借了文章裡的字，但說的是另一件事。"
+        },
+        {
+          "type": "細節",
+          "q": "What did Lucky do with Mrs. Lin's glove?",
+          "options": [
+            "He took it to the market.",
+            "He washed it.",
+            "He hid it among the plants on the balcony.",
+            "He hid it under the sofa in Kevin's home."
+          ],
+          "answer": 3,
+          "explain": "依據：he took one of your gloves and hid it somewhere. We found it under our sofa（our sofa 是 Kevin 家的沙發）。B 洗手套的是 Kevin；C 陽台上的植物是林太太澆水的地方；A 市場是林太太要去的地方。這些選項都用了文章裡的字，但不是狗做的事。"
+        },
+        {
+          "type": "推論",
+          "q": "What can we guess about Mrs. Lin?",
+          "options": [
+            "She is often too busy to help others.",
+            "She does more than people ask her to do.",
+            "She doesn't like dogs very much.",
+            "She wants Kevin to buy her a new glove."
+          ],
+          "answer": 1,
+          "explain": "文章說她幫忙澆陽台的植物，even though we forgot to ask you（他們根本忘了拜託她），可見她會主動多做。A 她每天都來幫忙，不是太忙；C 她每天遛狗，看不出不喜歡狗；D 文章沒提到。"
+        }
+      ],
+      "translation": "親愛的林太太：\n\n非常謝謝您上週在我和爸媽去台南找舅舅的時候幫忙我們。哥哥要考試得留在家，您幫他一起照顧我們的狗樂樂。我們回到家時，樂樂衝到門口跳到我身上，看起來又開心又健康。\n\n哥哥跟我說，您每天早上去市場前都會帶樂樂去散步。哥哥則是每天放學後的晚上餵樂樂吃晚餐。您還幫我們澆了陽台上的植物，雖然我們忘了拜託您。爸爸說那些植物看起來比我們出門前還好！\n\n我知道樂樂有時很頑皮。您跟媽媽說，牠拿走了您的一隻手套，不知道藏到哪裡。我們昨天在我們家沙發底下找到了，我已經幫您洗好了。這個週末我會把手套拿去還您，再帶一些台南的鳳梨酥給您。\n\n如果您需要人幫忙照顧您的貓「雪球」，請跟我說，我很樂意幫您餵牠。\n\n您的鄰居\nKevin"
+    },
+    {
+      "id": "r56",
+      "title": "Who Is Bringing What?",
+      "genre": "對話",
+      "passage": "Ms. Chen: Okay, everyone, our class party is on Friday. Let's check who is bringing what.\n\nJason: I'll bring juice. Oh, wait. My mom said the bottles are too heavy for me to carry on the bus. Can I bring paper cups and plates instead?\n\nMs. Chen: Sure. Then who can bring drinks?\n\nMia: My dad drives me to school, so I can bring the juice.\n\nBen: I was going to bake cookies, but our oven is broken. I'll buy some fruit at the market near my home.\n\nMs. Chen: That's fine. Fruit is healthier anyway. Lily, are you still bringing the music speaker?\n\nLily: Yes. And Amy is going to make a list of everyone's favorite songs. She's sick today, but she sent me a message about it.\n\nMs. Chen: Great. I'll bring a cake. Remember, the party starts right after lunch, so don't eat too much!",
+      "vocab": [
+        [
+          "juice",
+          "果汁"
+        ],
+        [
+          "bottle",
+          "瓶子"
+        ],
+        [
+          "heavy",
+          "重的"
+        ],
+        [
+          "instead",
+          "改為；代替"
+        ],
+        [
+          "bake",
+          "烤（餅乾、蛋糕）"
+        ],
+        [
+          "oven",
+          "烤箱"
+        ],
+        [
+          "broken",
+          "壞掉的"
+        ],
+        [
+          "speaker",
+          "喇叭；音響"
+        ]
+      ],
+      "questions": [
+        {
+          "type": "主旨",
+          "q": "What are the students and Ms. Chen mainly talking about?",
+          "options": [
+            "Why Ben's oven is broken.",
+            "Where to buy fruit.",
+            "What each person will bring to the class party.",
+            "Which songs to play at the party."
+          ],
+          "answer": 2,
+          "explain": "陳老師一開始就說 Let's check who is bringing what，後面每個人輪流說要帶什麼，所以 C 才能包住整段對話。A、B、D 都只是其中一個人說的一小段。"
+        },
+        {
+          "type": "細節",
+          "q": "Who will bring the juice?",
+          "options": [
+            "Jason.",
+            "Mia.",
+            "Ms. Chen.",
+            "Ben."
+          ],
+          "answer": 1,
+          "explain": "依據：Mia 說 so I can bring the juice. Jason 一開始說要帶果汁，但馬上改成帶紙杯和盤子，所以不是他。這種「計畫改了」的題目要看最後決定的內容。"
+        },
+        {
+          "type": "細節",
+          "q": "What will Ben bring to the party?",
+          "options": [
+            "Cookies.",
+            "Paper cups and plates.",
+            "A cake.",
+            "Fruit."
+          ],
+          "answer": 3,
+          "explain": "依據：Ben 說 I'll buy some fruit at the market near my home. 他本來要烤餅乾，但烤箱壞了，所以不是 A。B 是 Jason 要帶的，C 是陳老師要帶的。"
+        },
+        {
+          "type": "細節",
+          "q": "Who is making the list of favorite songs?",
+          "options": [
+            "Amy.",
+            "Lily.",
+            "Mia.",
+            "Ms. Chen."
+          ],
+          "answer": 0,
+          "explain": "依據：Lily 說 Amy is going to make a list of everyone's favorite songs. Lily 自己負責的是帶音響，傳話的人是 Lily，但做歌單的是 Amy，不要選成說話的人。"
+        },
+        {
+          "type": "推論",
+          "q": "Why did Jason change what he will bring?",
+          "options": [
+            "Juice bottles are hard for him to carry on the bus.",
+            "He forgot to buy juice.",
+            "Mia asked him to change.",
+            "His mom doesn't like juice."
+          ],
+          "answer": 0,
+          "explain": "依據：My mom said the bottles are too heavy for me to carry on the bus. 他搭公車，瓶裝果汁太重。B、C、D 對話裡都沒有提到。"
+        }
+      ],
+      "translation": "陳老師：好，各位，我們的班級派對在星期五。我們來確認一下誰要帶什麼。\n\nJason：我帶果汁。噢，等等。我媽說瓶子太重，我搭公車拿不動。我可以改帶紙杯和盤子嗎？\n\n陳老師：當然可以。那誰可以帶飲料？\n\nMia：我爸開車送我上學，所以我可以帶果汁。\n\nBen：我本來要烤餅乾，可是我們家的烤箱壞了。我會在家附近的市場買一些水果。\n\n陳老師：沒問題，反正水果比較健康。Lily，你還是帶音響嗎？\n\nLily：對。還有 Amy 會把大家最喜歡的歌整理成一張歌單。她今天生病，但她有傳訊息跟我說。\n\n陳老師：太好了。我會帶一個蛋糕。記得，派對午餐後馬上開始，所以午餐不要吃太多喔！"
+    },
+    {
+      "id": "r57",
+      "title": "How Penguin Dads Keep Eggs Warm",
+      "genre": "科學知識",
+      "passage": "Emperor penguins live in Antarctica, one of the coldest places on Earth. They have an unusual way of taking care of their eggs.\n\nAt the start of winter, the mother penguin lays one egg. Then she carefully passes it to the father. This must be done quickly, because the egg can freeze if it stays on the ice. Next, the mother walks back to the sea to find food. She will be gone for most of the winter.\n\nThe father keeps the egg on top of his feet and covers it with a warm fold of skin. During this time, he does not eat at all. To stay warm in the strong winds, the fathers stand close together in a big group. They take turns moving from the cold outside of the group to the warm middle.\n\nNear the end of winter, the chick comes out of the egg. Soon after that, the mother comes back with food in her stomach for the baby. Finally, the hungry father can go to the sea to eat.",
+      "vocab": [
+        [
+          "unusual",
+          "不尋常的；特別的"
+        ],
+        [
+          "lay (an egg)",
+          "下（蛋）"
+        ],
+        [
+          "pass",
+          "傳；交給"
+        ],
+        [
+          "freeze",
+          "結冰；凍住"
+        ],
+        [
+          "fold",
+          "摺；（皮膚的）皺褶"
+        ],
+        [
+          "take turns",
+          "輪流"
+        ],
+        [
+          "chick",
+          "雛鳥；小鳥"
+        ],
+        [
+          "stomach",
+          "胃"
+        ]
+      ],
+      "questions": [
+        {
+          "type": "主旨",
+          "q": "What is the reading mainly about?",
+          "options": [
+            "Why Antarctica is so cold.",
+            "How emperor penguins find food in the sea.",
+            "Why penguin chicks are always hungry.",
+            "How emperor penguin parents take turns caring for their egg and chick."
+          ],
+          "answer": 3,
+          "explain": "文章從媽媽下蛋、交給爸爸，講到爸爸孵蛋、媽媽回來換班，D 能包住整篇。A 只是第一句的背景；B 找食物只提到一兩句；C 文章沒說。"
+        },
+        {
+          "type": "細節",
+          "q": "What does the mother penguin do right after she passes the egg to the father?",
+          "options": [
+            "She keeps it warm on her feet.",
+            "She walks back to the sea to find food.",
+            "She stands with other penguins in a big group.",
+            "She waits for the chick to come out."
+          ],
+          "answer": 1,
+          "explain": "依據：Then she carefully passes it to the father… Next, the mother walks back to the sea to find food. 題目問「交蛋之後」，看 Next 後面那句。A 和 C 是爸爸做的事。"
+        },
+        {
+          "type": "細節",
+          "q": "Where does the father keep the egg?",
+          "options": [
+            "On top of his feet, under a warm fold of skin.",
+            "In a hole in the ice.",
+            "In the middle of the sea.",
+            "On the mother's back."
+          ],
+          "answer": 0,
+          "explain": "依據：The father keeps the egg on top of his feet and covers it with a warm fold of skin. B 文章說蛋放在冰上會結凍，所以不可能放冰洞裡；C、D 都沒提到。"
+        },
+        {
+          "type": "細節",
+          "q": "Why do the father penguins stand close together?",
+          "options": [
+            "To protect the eggs from other animals.",
+            "To share their food.",
+            "To stay warm in the strong winds.",
+            "To wait for the mothers."
+          ],
+          "answer": 2,
+          "explain": "依據：To stay warm in the strong winds, the fathers stand close together in a big group. B 爸爸這段時間 does not eat at all，根本沒有食物可以分；A、D 文章沒說是擠在一起的原因。"
+        },
+        {
+          "type": "推論",
+          "q": "What can we guess about the father penguin at the end of winter?",
+          "options": [
+            "He has gained a lot of weight.",
+            "He has already gone to the sea many times.",
+            "He wants to stay with the chick and never leave.",
+            "He is probably much thinner than at the start of winter."
+          ],
+          "answer": 3,
+          "explain": "文章說爸爸孵蛋期間 does not eat at all，最後是 the hungry father 才能去海裡吃東西。整個冬天沒吃，應該瘦了很多。A 正好相反；B 他一直守著蛋，沒去過海裡；C 文章說他最後會去海裡吃東西。"
+        }
+      ],
+      "translation": "皇帝企鵝住在南極，地球上最冷的地方之一。牠們照顧蛋的方式很特別。\n\n冬天開始時，企鵝媽媽會下一顆蛋，接著小心地把蛋交給爸爸。這個動作一定要很快，因為蛋留在冰上會結凍。然後，媽媽走回海裡找食物，大半個冬天都不會回來。\n\n爸爸把蛋放在腳上，用一層溫暖的皮膚皺褶蓋住。這段期間，牠完全不吃東西。為了在強風中保暖，爸爸們會緊緊擠在一起，圍成一大群。牠們輪流從外圈冷的地方移到中間暖的地方。\n\n冬天快結束時，小企鵝破殼而出。不久之後，媽媽帶著胃裡的食物回來餵寶寶。最後，餓壞了的爸爸終於可以去海裡吃東西了。"
+    },
+    {
+      "id": "r58",
+      "title": "Sports Day Sign-Up",
+      "genre": "公告／圖表",
+      "passage": "Next month, Sunny Junior High will hold its Sports Day. Each student can sign up for one event. Here is how many Grade 8 students have signed up so far:\n\n• Running race: 36 students\n• Basketball shooting: 24 students\n• Tug of war: 48 students\n• Jump rope: 12 students\n\nThere are 150 students in Grade 8, and everyone must choose an event by Friday. Students who sign up for tug of war will practice every Tuesday and Thursday after school, because each team needs to learn to pull together.\n\nThe P.E. teacher, Mr. Wu, said, \"Tug of war is always the most popular event. It's fun, and you don't need to be the fastest or the strongest to help your team.\"",
+      "vocab": [
+        [
+          "sign up (for)",
+          "報名"
+        ],
+        [
+          "event",
+          "比賽項目"
+        ],
+        [
+          "so far",
+          "到目前為止"
+        ],
+        [
+          "tug of war",
+          "拔河"
+        ],
+        [
+          "jump rope",
+          "跳繩"
+        ],
+        [
+          "practice",
+          "練習"
+        ],
+        [
+          "pull",
+          "拉"
+        ],
+        [
+          "popular",
+          "受歡迎的"
+        ]
+      ],
+      "questions": [
+        {
+          "type": "主旨",
+          "q": "What is the reading mainly about?",
+          "options": [
+            "How to win at tug of war.",
+            "Mr. Wu's favorite sport.",
+            "How many Grade 8 students have signed up for each Sports Day event so far.",
+            "Why students must practice after school."
+          ],
+          "answer": 2,
+          "explain": "文章主要是列出八年級目前各項目報名人數，再補充報名期限和拔河練習時間。A、B、D 都只是其中一小段。"
+        },
+        {
+          "type": "計算",
+          "q": "How many Grade 8 students have NOT signed up for an event yet?",
+          "options": [
+            "120.",
+            "30.",
+            "50.",
+            "12."
+          ],
+          "answer": 1,
+          "explain": "先把已報名的人加起來：36 + 24 + 48 + 12 = 120 人。八年級共 150 人，150 − 120 = 30 人還沒報名。120 是已報名的人數，不是答案；12 是跳繩的人數。"
+        },
+        {
+          "type": "計算",
+          "q": "What percent of Grade 8 students have signed up for tug of war?",
+          "options": [
+            "32%.",
+            "48%.",
+            "30%.",
+            "24%."
+          ],
+          "answer": 0,
+          "explain": "拔河 48 人，全年級 150 人：48 ÷ 150 = 0.32，也就是 32%。48 是人數不是百分比，要除以全年級人數才是百分比。"
+        },
+        {
+          "type": "細節",
+          "q": "When will the tug-of-war students practice?",
+          "options": [
+            "Every Monday and Wednesday after school.",
+            "Every Friday before school.",
+            "Only on Sports Day.",
+            "Every Tuesday and Thursday after school."
+          ],
+          "answer": 3,
+          "explain": "依據：Students who sign up for tug of war will practice every Tuesday and Thursday after school. B 的 Friday 是報名截止日，不是練習日。"
+        },
+        {
+          "type": "推論",
+          "q": "Why does Mr. Wu think so many students like tug of war?",
+          "options": [
+            "Only the strongest students can join it.",
+            "It is the shortest event.",
+            "Everyone can help the team, not only the fastest or strongest students.",
+            "Students don't need to practice for it."
+          ],
+          "answer": 2,
+          "explain": "依據：you don't need to be the fastest or the strongest to help your team，意思是每個人都能幫上忙。A 正好相反；D 文章說拔河每週要練習兩次；B 文章沒提到。"
+        }
+      ],
+      "translation": "下個月，陽光國中要舉辦運動會。每位學生可以報名一個項目。以下是到目前為止八年級的報名人數：\n\n• 賽跑：36 人\n• 投籃：24 人\n• 拔河：48 人\n• 跳繩：12 人\n\n八年級共有 150 位學生，每個人都要在星期五前選好項目。報名拔河的同學每週二、週四放學後要練習，因為每一隊都要學會一起用力拉。\n\n體育老師吳老師說：「拔河一直都是最受歡迎的項目。它很好玩，而且你不用是跑最快或力氣最大的人，也能幫上你的隊伍。」"
     }
   ]
 }
